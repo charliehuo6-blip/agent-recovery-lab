@@ -1,0 +1,37 @@
+{
+  "application": "Gitea",
+  "binary_sha256": "7ce663c56143843f17b297f103d55c29913eb682998b91fec1e57d0921110917",
+  "sources": {
+    "src/recovery_lab/gitea.py": "0787bf3d99773efbdafa597688c5aa1a05ac75be8374aca67bcfd40030b30f2d",
+    "src/recovery_lab/worker.py": "0fe14b16545e457a425f31df8815064efe7dc9b9ec789f94c5f189c9359e067b",
+    "scripts/gitea_support.py": "73872f09236916831bac97e0c3ceef04322d91a988cb8bf81513da15c12b4faf",
+    "scripts/run_gitea.py": "42935ec1d3d9a8f229ba63bf16521dfe3defc49cdb3a517b628529d22f74460b"
+  },
+  "repeats": 3,
+  "strategies": [
+    "retry",
+    "checkpoint",
+    "reconcile",
+    "locked_reconcile"
+  ],
+  "faults": [
+    "none",
+    "crash_before_post",
+    "drop_response",
+    "crash_after_commit",
+    "crash_after_checkpoint"
+  ],
+  "frozen_utc": "2026-11-28T20:07:50.973375+00:00",
+  "python": "3.13.2",
+  "platform": "Windows",
+  "scope": "comment execution; no model planning",
+  "race_modes": [
+    "unlocked",
+    "shared_lock",
+    "split_lock_domains"
+  ],
+  "boundary_modes": [
+    "marker_after_unrelated_comments",
+    "payload_conflict"
+  ]
+}

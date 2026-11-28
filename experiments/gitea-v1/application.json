@@ -1,0 +1,7 @@
+{
+  "version": "1.26.4",
+  "binary_sha256": "7ce663c56143843f17b297f103d55c29913eb682998b91fec1e57d0921110917",
+  "unmodified_application": true,
+  "endpoint": "loopback HTTP",
+  "storage": "SQLite"
+}

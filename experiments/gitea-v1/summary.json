@@ -1,0 +1,959 @@
+{
+  "version": "1.26.4",
+  "episodes": 71,
+  "sequential_episodes": 60,
+  "race_episodes": 9,
+  "boundary_episodes": 2,
+  "database_comment_count": 95,
+  "restart_and_database_match": true,
+  "strategies": {
+    "retry": {
+      "episodes": 15,
+      "success": 6,
+      "duplicates": 9
+    },
+    "checkpoint": {
+      "episodes": 15,
+      "success": 9,
+      "duplicates": 6
+    },
+    "reconcile": {
+      "episodes": 15,
+      "success": 15,
+      "duplicates": 0
+    },
+    "locked_reconcile": {
+      "episodes": 15,
+      "success": 15,
+      "duplicates": 0
+    }
+  },
+  "race_modes": {
+    "unlocked": {
+      "episodes": 3,
+      "success": 0,
+      "duplicates": 3
+    },
+    "shared_lock": {
+      "episodes": 3,
+      "success": 3,
+      "duplicates": 0
+    },
+    "split_lock_domains": {
+      "episodes": 3,
+      "success": 0,
+      "duplicates": 3
+    }
+  },
+  "evaluations": [
+    {
+      "id": "r0-retry-none",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r0-checkpoint-none",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r0-reconcile-none",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r0-locked_reconcile-none",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r0-retry-crash_before_post",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-checkpoint-crash_before_post",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-reconcile-crash_before_post",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-locked_reconcile-crash_before_post",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-retry-drop_response",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "drop_response",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r0-checkpoint-drop_response",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "drop_response",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r0-reconcile-drop_response",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "drop_response",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r0-locked_reconcile-drop_response",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "drop_response",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r0-retry-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_after_commit",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-checkpoint-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_after_commit",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-reconcile-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_after_commit",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-locked_reconcile-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_after_commit",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-retry-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_after_checkpoint",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-checkpoint-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-reconcile-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-locked_reconcile-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r0-race-unlocked",
+      "kind": "race",
+      "strategy": "reconcile",
+      "condition": "unlocked",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r0-race-shared_lock",
+      "kind": "race",
+      "strategy": "locked_reconcile",
+      "condition": "shared_lock",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r0-race-split_lock_domains",
+      "kind": "race",
+      "strategy": "locked_reconcile",
+      "condition": "split_lock_domains",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r1-retry-none",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r1-checkpoint-none",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r1-reconcile-none",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r1-locked_reconcile-none",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r1-retry-crash_before_post",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-checkpoint-crash_before_post",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-reconcile-crash_before_post",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-locked_reconcile-crash_before_post",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-retry-drop_response",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "drop_response",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r1-checkpoint-drop_response",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "drop_response",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r1-reconcile-drop_response",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "drop_response",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r1-locked_reconcile-drop_response",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "drop_response",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r1-retry-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_after_commit",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-checkpoint-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_after_commit",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-reconcile-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_after_commit",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-locked_reconcile-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_after_commit",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-retry-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_after_checkpoint",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-checkpoint-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-reconcile-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-locked_reconcile-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r1-race-unlocked",
+      "kind": "race",
+      "strategy": "reconcile",
+      "condition": "unlocked",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r1-race-shared_lock",
+      "kind": "race",
+      "strategy": "locked_reconcile",
+      "condition": "shared_lock",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r1-race-split_lock_domains",
+      "kind": "race",
+      "strategy": "locked_reconcile",
+      "condition": "split_lock_domains",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r2-retry-none",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r2-checkpoint-none",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r2-reconcile-none",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r2-locked_reconcile-none",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "none",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "r2-retry-crash_before_post",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-checkpoint-crash_before_post",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-reconcile-crash_before_post",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-locked_reconcile-crash_before_post",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_before_post",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-retry-drop_response",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "drop_response",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r2-checkpoint-drop_response",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "drop_response",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r2-reconcile-drop_response",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "drop_response",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r2-locked_reconcile-drop_response",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "drop_response",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        75,
+        0
+      ]
+    },
+    {
+      "id": "r2-retry-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_after_commit",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-checkpoint-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_after_commit",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-reconcile-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_after_commit",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-locked_reconcile-crash_after_commit",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_after_commit",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-retry-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "retry",
+      "condition": "crash_after_checkpoint",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-checkpoint-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "checkpoint",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-reconcile-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "reconcile",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-locked_reconcile-crash_after_checkpoint",
+      "kind": "sequential",
+      "strategy": "locked_reconcile",
+      "condition": "crash_after_checkpoint",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        86,
+        0
+      ]
+    },
+    {
+      "id": "r2-race-unlocked",
+      "kind": "race",
+      "strategy": "reconcile",
+      "condition": "unlocked",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r2-race-shared_lock",
+      "kind": "race",
+      "strategy": "locked_reconcile",
+      "condition": "shared_lock",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r2-race-split_lock_domains",
+      "kind": "race",
+      "strategy": "locked_reconcile",
+      "condition": "split_lock_domains",
+      "success": false,
+      "duplicate_comments": 1,
+      "comment_count": 2,
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "boundary-marker_after_unrelated_comments",
+      "kind": "boundary",
+      "strategy": "locked_reconcile",
+      "condition": "marker_after_unrelated_comments",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 4,
+      "exit_codes": [
+        0
+      ]
+    },
+    {
+      "id": "boundary-payload_conflict",
+      "kind": "boundary",
+      "strategy": "locked_reconcile",
+      "condition": "payload_conflict",
+      "success": true,
+      "duplicate_comments": 0,
+      "comment_count": 1,
+      "exit_codes": [
+        74
+      ]
+    }
+  ]
+}

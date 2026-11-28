@@ -1,0 +1,1195 @@
+{
+  "sqlite_integrity": "ok",
+  "server_restarted": true,
+  "database_comments": [
+    {
+      "id": 1,
+      "issue_id": 1,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 2,
+      "issue_id": 2,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 3,
+      "issue_id": 3,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 4,
+      "issue_id": 4,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 5,
+      "issue_id": 5,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 6,
+      "issue_id": 6,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 7,
+      "issue_id": 7,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 8,
+      "issue_id": 8,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 9,
+      "issue_id": 9,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 10,
+      "issue_id": 9,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 11,
+      "issue_id": 10,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 12,
+      "issue_id": 10,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 13,
+      "issue_id": 11,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 14,
+      "issue_id": 12,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 15,
+      "issue_id": 13,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 16,
+      "issue_id": 13,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 17,
+      "issue_id": 14,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 18,
+      "issue_id": 14,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 19,
+      "issue_id": 15,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 20,
+      "issue_id": 16,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 21,
+      "issue_id": 17,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 22,
+      "issue_id": 17,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 23,
+      "issue_id": 18,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 24,
+      "issue_id": 19,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 25,
+      "issue_id": 20,
+      "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 26,
+      "issue_id": 21,
+      "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-unlocked -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 27,
+      "issue_id": 21,
+      "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-unlocked -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 28,
+      "issue_id": 22,
+      "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-shared_lock -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 29,
+      "issue_id": 23,
+      "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-split_lock_domains -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 30,
+      "issue_id": 23,
+      "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-split_lock_domains -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 31,
+      "issue_id": 24,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 32,
+      "issue_id": 25,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 33,
+      "issue_id": 26,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 34,
+      "issue_id": 27,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 35,
+      "issue_id": 28,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 36,
+      "issue_id": 29,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 37,
+      "issue_id": 30,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 38,
+      "issue_id": 31,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 39,
+      "issue_id": 32,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 40,
+      "issue_id": 32,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 41,
+      "issue_id": 33,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 42,
+      "issue_id": 33,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 43,
+      "issue_id": 34,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 44,
+      "issue_id": 35,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 45,
+      "issue_id": 36,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 46,
+      "issue_id": 36,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 47,
+      "issue_id": 37,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 48,
+      "issue_id": 37,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 49,
+      "issue_id": 38,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 50,
+      "issue_id": 39,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 51,
+      "issue_id": 40,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 52,
+      "issue_id": 40,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 53,
+      "issue_id": 41,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 54,
+      "issue_id": 42,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 55,
+      "issue_id": 43,
+      "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 56,
+      "issue_id": 44,
+      "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-unlocked -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 57,
+      "issue_id": 44,
+      "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-unlocked -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 58,
+      "issue_id": 45,
+      "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-shared_lock -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 59,
+      "issue_id": 46,
+      "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-split_lock_domains -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 60,
+      "issue_id": 46,
+      "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-split_lock_domains -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 61,
+      "issue_id": 47,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 62,
+      "issue_id": 48,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 63,
+      "issue_id": 49,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 64,
+      "issue_id": 50,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-none -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 65,
+      "issue_id": 51,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 66,
+      "issue_id": 52,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 67,
+      "issue_id": 53,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 68,
+      "issue_id": 54,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-crash_before_post -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 69,
+      "issue_id": 55,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 70,
+      "issue_id": 55,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 71,
+      "issue_id": 56,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 72,
+      "issue_id": 56,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 73,
+      "issue_id": 57,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 74,
+      "issue_id": 58,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-drop_response -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 75,
+      "issue_id": 59,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 76,
+      "issue_id": 59,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 77,
+      "issue_id": 60,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 78,
+      "issue_id": 60,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 79,
+      "issue_id": 61,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 80,
+      "issue_id": 62,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-crash_after_commit -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 81,
+      "issue_id": 63,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 82,
+      "issue_id": 63,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 83,
+      "issue_id": 64,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 84,
+      "issue_id": 65,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 85,
+      "issue_id": 66,
+      "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-crash_after_checkpoint -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 86,
+      "issue_id": 67,
+      "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-unlocked -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 87,
+      "issue_id": 67,
+      "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-unlocked -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 88,
+      "issue_id": 68,
+      "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-shared_lock -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 89,
+      "issue_id": 69,
+      "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-split_lock_domains -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 90,
+      "issue_id": 69,
+      "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-split_lock_domains -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 91,
+      "issue_id": 70,
+      "body": "Unrelated comment 0",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 92,
+      "issue_id": 70,
+      "body": "Unrelated comment 1",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 93,
+      "issue_id": 70,
+      "body": "Unrelated comment 2",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 94,
+      "issue_id": 70,
+      "body": "Expected issue update.\n\n<!-- recovery-lab:boundary-marker_after_unrelated_comments -->",
+      "author": "recovery-lab"
+    },
+    {
+      "id": 95,
+      "issue_id": 71,
+      "body": "Different payload\n\n<!-- recovery-lab:boundary-payload_conflict -->",
+      "author": "recovery-lab"
+    }
+  ],
+  "after_restart": {
+    "r0-retry-none": [
+      {
+        "id": 1,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-checkpoint-none": [
+      {
+        "id": 2,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-reconcile-none": [
+      {
+        "id": 3,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-locked_reconcile-none": [
+      {
+        "id": 4,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-retry-crash_before_post": [
+      {
+        "id": 5,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-checkpoint-crash_before_post": [
+      {
+        "id": 6,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-reconcile-crash_before_post": [
+      {
+        "id": 7,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-locked_reconcile-crash_before_post": [
+      {
+        "id": 8,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-retry-drop_response": [
+      {
+        "id": 9,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-drop_response -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 10,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-checkpoint-drop_response": [
+      {
+        "id": 11,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-drop_response -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 12,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-reconcile-drop_response": [
+      {
+        "id": 13,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-locked_reconcile-drop_response": [
+      {
+        "id": 14,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-retry-crash_after_commit": [
+      {
+        "id": 15,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_commit -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 16,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-checkpoint-crash_after_commit": [
+      {
+        "id": 17,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_after_commit -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 18,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-reconcile-crash_after_commit": [
+      {
+        "id": 19,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-locked_reconcile-crash_after_commit": [
+      {
+        "id": 20,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-retry-crash_after_checkpoint": [
+      {
+        "id": 21,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 22,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-retry-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-checkpoint-crash_after_checkpoint": [
+      {
+        "id": 23,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-checkpoint-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-reconcile-crash_after_checkpoint": [
+      {
+        "id": 24,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-reconcile-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-locked_reconcile-crash_after_checkpoint": [
+      {
+        "id": 25,
+        "body": "Recovery check 0: request acknowledged for review.\n\n<!-- recovery-lab:r0-locked_reconcile-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-race-unlocked": [
+      {
+        "id": 26,
+        "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-unlocked -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 27,
+        "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-unlocked -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-race-shared_lock": [
+      {
+        "id": 28,
+        "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-shared_lock -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r0-race-split_lock_domains": [
+      {
+        "id": 29,
+        "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-split_lock_domains -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 30,
+        "body": "Concurrent recovery check 0.\n\n<!-- recovery-lab:r0-race-split_lock_domains -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-retry-none": [
+      {
+        "id": 31,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-checkpoint-none": [
+      {
+        "id": 32,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-reconcile-none": [
+      {
+        "id": 33,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-locked_reconcile-none": [
+      {
+        "id": 34,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-retry-crash_before_post": [
+      {
+        "id": 35,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-checkpoint-crash_before_post": [
+      {
+        "id": 36,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-reconcile-crash_before_post": [
+      {
+        "id": 37,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-locked_reconcile-crash_before_post": [
+      {
+        "id": 38,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-retry-drop_response": [
+      {
+        "id": 39,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-drop_response -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 40,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-checkpoint-drop_response": [
+      {
+        "id": 41,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-drop_response -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 42,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-reconcile-drop_response": [
+      {
+        "id": 43,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-locked_reconcile-drop_response": [
+      {
+        "id": 44,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-retry-crash_after_commit": [
+      {
+        "id": 45,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_commit -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 46,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-checkpoint-crash_after_commit": [
+      {
+        "id": 47,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_after_commit -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 48,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-reconcile-crash_after_commit": [
+      {
+        "id": 49,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-locked_reconcile-crash_after_commit": [
+      {
+        "id": 50,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-retry-crash_after_checkpoint": [
+      {
+        "id": 51,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 52,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-retry-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-checkpoint-crash_after_checkpoint": [
+      {
+        "id": 53,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-checkpoint-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-reconcile-crash_after_checkpoint": [
+      {
+        "id": 54,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-reconcile-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-locked_reconcile-crash_after_checkpoint": [
+      {
+        "id": 55,
+        "body": "Recovery check 1: request acknowledged for review.\n\n<!-- recovery-lab:r1-locked_reconcile-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-race-unlocked": [
+      {
+        "id": 56,
+        "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-unlocked -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 57,
+        "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-unlocked -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-race-shared_lock": [
+      {
+        "id": 58,
+        "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-shared_lock -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r1-race-split_lock_domains": [
+      {
+        "id": 59,
+        "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-split_lock_domains -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 60,
+        "body": "Concurrent recovery check 1.\n\n<!-- recovery-lab:r1-race-split_lock_domains -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-retry-none": [
+      {
+        "id": 61,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-checkpoint-none": [
+      {
+        "id": 62,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-reconcile-none": [
+      {
+        "id": 63,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-locked_reconcile-none": [
+      {
+        "id": 64,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-none -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-retry-crash_before_post": [
+      {
+        "id": 65,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-checkpoint-crash_before_post": [
+      {
+        "id": 66,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-reconcile-crash_before_post": [
+      {
+        "id": 67,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-locked_reconcile-crash_before_post": [
+      {
+        "id": 68,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-crash_before_post -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-retry-drop_response": [
+      {
+        "id": 69,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-drop_response -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 70,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-checkpoint-drop_response": [
+      {
+        "id": 71,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-drop_response -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 72,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-reconcile-drop_response": [
+      {
+        "id": 73,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-locked_reconcile-drop_response": [
+      {
+        "id": 74,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-drop_response -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-retry-crash_after_commit": [
+      {
+        "id": 75,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_commit -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 76,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-checkpoint-crash_after_commit": [
+      {
+        "id": 77,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_after_commit -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 78,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-reconcile-crash_after_commit": [
+      {
+        "id": 79,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-locked_reconcile-crash_after_commit": [
+      {
+        "id": 80,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-crash_after_commit -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-retry-crash_after_checkpoint": [
+      {
+        "id": 81,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 82,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-retry-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-checkpoint-crash_after_checkpoint": [
+      {
+        "id": 83,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-checkpoint-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-reconcile-crash_after_checkpoint": [
+      {
+        "id": 84,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-reconcile-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-locked_reconcile-crash_after_checkpoint": [
+      {
+        "id": 85,
+        "body": "Recovery check 2: request acknowledged for review.\n\n<!-- recovery-lab:r2-locked_reconcile-crash_after_checkpoint -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-race-unlocked": [
+      {
+        "id": 86,
+        "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-unlocked -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 87,
+        "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-unlocked -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-race-shared_lock": [
+      {
+        "id": 88,
+        "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-shared_lock -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "r2-race-split_lock_domains": [
+      {
+        "id": 89,
+        "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-split_lock_domains -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 90,
+        "body": "Concurrent recovery check 2.\n\n<!-- recovery-lab:r2-race-split_lock_domains -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "boundary-marker_after_unrelated_comments": [
+      {
+        "id": 91,
+        "body": "Unrelated comment 0",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 92,
+        "body": "Unrelated comment 1",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 93,
+        "body": "Unrelated comment 2",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 94,
+        "body": "Expected issue update.\n\n<!-- recovery-lab:boundary-marker_after_unrelated_comments -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "boundary-payload_conflict": [
+      {
+        "id": 95,
+        "body": "Different payload\n\n<!-- recovery-lab:boundary-payload_conflict -->",
+        "author": "recovery-lab"
+      }
+    ]
+  }
+}

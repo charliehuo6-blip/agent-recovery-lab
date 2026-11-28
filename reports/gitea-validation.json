@@ -1,0 +1,23 @@
+{
+  "project_tests": {
+    "run": 24,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0
+  },
+  "semantic_tamper_scenarios": 6,
+  "original_episodes_reaudited": 864,
+  "gitea_episodes_reaudited": 71,
+  "gitea_database_rows_reconciled": 95,
+  "checks": [
+    "unittest suite",
+    "original oracle and Qwen audits",
+    "original report reproduction",
+    "Gitea source fingerprints and evidence audit",
+    "Gitea report reproduction",
+    "Ruff lint",
+    "Ruff format"
+  ],
+  "execution": "local Windows, Python 3.13.2",
+  "scope": "controlled integration; no external adoption or production claim"
+}

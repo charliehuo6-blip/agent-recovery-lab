@@ -1,0 +1,28 @@
+{
+  "preflights": [
+    {
+      "stage": "initial startup",
+      "outcome": "failed",
+      "reason": "upstream default SSH path outside isolated work directory",
+      "resolution": "explicit isolated SSH_ROOT_PATH and disabled authorized-key generation"
+    },
+    {
+      "stage": "restricted runtime startup",
+      "outcome": "timed out",
+      "resolution": "loopback service executed in authorized local runtime"
+    },
+    {
+      "stage": "first API matrix",
+      "outcome": "stopped during first episode",
+      "reason": "issue-specific comments endpoint ignores unsupported page/limit parameters",
+      "resolution": "verified actual Swagger and pinned source; use one unfiltered issue comment list request"
+    },
+    {
+      "stage": "corrected complete preflight",
+      "outcome": "passed",
+      "episodes": 25,
+      "sqlite_and_restart_match": true
+    }
+  ],
+  "scope": "development evidence; excluded from 71 formal episodes"
+}

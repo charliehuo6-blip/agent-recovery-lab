@@ -2,6 +2,43 @@
 
 **A tool commits a write. The agent crashes before recording success. What happens on retry?**
 
+## Real-application follow-up: Gitea
+
+The lab now includes an **unmodified Gitea 1.26.4 application** running locally.
+Workers post actual issue comments over HTTP. A proxy drops committed responses,
+worker processes crash and restart, and concurrent workers contend for one operation.
+The auditor checks Gitea's SQLite comment rows and HTTP state again after server restart.
+
+| Strategy | Successful sequential episodes | Extra comments |
+|---|---:|---:|
+| Retry | 6/15 | 9 |
+| Checkpoint | 9/15 | 6 |
+| Comment reconciliation | 15/15 | 0 |
+| Reconciliation + shared local lock | 15/15 | 0 |
+
+**The concurrency result matters:** marker lookup alone duplicates the comment in
+all three deliberately synchronized races. A shared local OS lock avoids duplication
+in 3/3; separate lock domains duplicate it in 3/3. This is a same-host coordination
+mechanism, not a distributed exactly-once guarantee. Gitea's comment API has no
+transactional receipt equivalent to the original synthetic service.
+
+The study contains 60 sequential episodes, nine races and two boundary checks.
+All 95 persisted comments match the database export and post-restart HTTP state.
+These are repeated fault fixtures, not production incident rates or model-quality scores.
+
+[Application results](reports/gitea-results.md) ·
+[Design and reproduction](research/gitea-integration.md) ·
+[Raw application evidence](experiments/gitea-v1)
+
+Audit the application records offline with the standard library:
+
+```sh
+python scripts/audit_gitea.py experiments/gitea-v1 --check
+python scripts/report_gitea.py --check
+```
+
+## Original controlled-service experiment
+
 A local systems experiment comparing retry, durable checkpoints, and checkpointing
 with transactional idempotency receipts and version checks. Real child processes
 crash and restart against a persistent SQLite tool service. Final state and side
