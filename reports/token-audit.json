@@ -1,0 +1,7 @@
+{
+  "plans_checked": 24,
+  "files_hashed": 6,
+  "input_tokens_match": true,
+  "output_tokens_match": true,
+  "scope": "tokenization and file identity; not independent proof of model generation"
+}

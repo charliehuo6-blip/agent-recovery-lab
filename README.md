@@ -1,0 +1,115 @@
+# Agent Recovery Lab
+
+**A tool commits a write. The agent crashes before recording success. What happens on retry?**
+
+A local systems experiment comparing retry, durable checkpoints, and checkpointing
+with transactional idempotency receipts and version checks. Real child processes
+crash and restart against a persistent SQLite tool service. Final state and side
+effects determine success, not the agent's completion message.
+
+The model-facing task is intentionally small: route a synthetic support ticket.
+Qwen2.5-1.5B generates a frozen decision for each task; the executors handle recovery.
+This isolates execution mechanics from model decisions. It does not evaluate adaptive
+LLM replanning, and it does not introduce a new distributed-systems algorithm.
+
+## Recorded outcome
+
+| Executor | Oracle plans: success | Adapted Qwen plans: success | Duplicate effects per run |
+|---|---:|---:|---:|
+| Retry | 48/144 | 36/144 | 72 |
+| Checkpoint | 72/144 | 54/144 | 48 |
+| Verified | 144/144 | 108/144 | 0 |
+
+864 audited episodes across both runs. These are deliberately constructed fault
+fixtures, not production success-rate estimates. Qwen chose the correct status on
+18/24 tasks; safe execution preserved its six wrong decisions. Its raw output also
+failed the strict JSON format in all 24 cases. The adapted condition accepts a single
+JSON code fence and does not correct the selected status. [Full results](reports/results.md).
+
+## Run the failure in under a minute
+
+Python 3.11+; the CPU core and tests have no third-party dependencies.
+
+```sh
+git clone https://github.com/charliehuo6-blip/agent-recovery-lab.git
+cd agent-recovery-lab
+export PYTHONPATH=src
+python scripts/demo.py
+```
+
+In PowerShell, replace `export PYTHONPATH=src` with `$env:PYTHONPATH = "src"`.
+
+The demonstration uses an oracle decision and a crash after the server write:
+
+| Executor | Worker exit codes | Audit side effects | Outcome |
+|---|---|---:|---|
+| Retry | 86, 0 | 2 | Duplicate write |
+| Checkpoint | 86, 0 | 2 | Pending checkpoint cannot resolve the ambiguity |
+| Verified | 86, 0 | 1 | Server receipt reconciles the committed operation |
+
+Exit 86 comes from `os._exit`, not a caught Python exception. The `audit` table is
+the observable non-idempotent side effect; setting a status alone would hide duplication.
+
+## Inspect the study
+
+- [Results and model parsing failure](reports/results.md)
+- [Experiment protocol and boundaries](research/protocol.md)
+- [Architecture and failure reasoning](research/design.md)
+- [Reproduce locally](research/reproduction.md)
+- [Development notes](research/development.md)
+
+Each published run crosses 24 tasks, six conditions and three executors: 432 episodes.
+One run uses oracle decisions; one uses the same 24 local Qwen decisions across
+paired conditions. Model output, token IDs, per-attempt exit codes, tool events,
+final snapshots and source fingerprints are included in `experiments/`.
+
+## Why checkpointing alone is insufficient
+
+```mermaid
+sequenceDiagram
+    participant Worker
+    participant Tool as Tool database
+    participant Journal as Client journal
+    Worker->>Journal: persist pending operation key
+    Worker->>Tool: mutate with operation key
+    Tool->>Tool: commit mutation + receipt atomically
+    Note over Worker: crash before acknowledgement/checkpoint
+    Worker->>Tool: after restart, lookup same operation key
+    Tool-->>Worker: recorded receipt
+    Worker->>Journal: persist completion
+```
+
+The two databases are not one transaction. Recovery works because the server records
+the operation identity with the mutation. A different key on retry would defeat this
+mechanism. A separate version check rejects stale writes that would overwrite a
+concurrent owner change. These mechanisms require tool-service support.
+
+## Verify the evidence
+
+```sh
+python -m unittest discover -s tests -v
+python -m recovery_lab.audit experiments/oracle-v2
+python -m recovery_lab.audit experiments/qwen-v1
+python scripts/render_report.py --check
+```
+
+The auditor folds events independently of the runner's grader, reconstructs mutations,
+checks complete paired coverage, and recomputes counts. Tamper tests cover changed
+final state, missing side effects, forged grades and altered receipts. Concurrency
+tests submit the same operation key from four threads and verify one committed effect.
+
+All recorded experiments run on a local Windows workstation; model generation uses
+an RTX 3060 Laptop with 6 GB VRAM. No paid APIs, cloud training or remote experiment
+runners are used. An optional manual GitHub workflow is included but is not triggered
+by publication. Model weights, credentials and SQLite working files are excluded.
+
+## Limits
+
+Faults occur at deterministic boundaries and were selected to expose known mechanisms.
+The synthetic tasks are not a representative production workload. Timing includes
+process startup; the recorded local runs overlap, so it is not an isolated latency
+benchmark. Correct recovery cannot repair an incorrect model decision. Server
+receipts do not create a general exactly-once guarantee across external systems.
+No external adoption, production readiness or general model ranking is claimed.
+
+Apache-2.0. See [third-party attribution](THIRD_PARTY.md) and [citation](CITATION.cff).

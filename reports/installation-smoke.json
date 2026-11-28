@@ -1,0 +1,15 @@
+{
+  "package_version": "0.1.0",
+  "python": "3.13.2",
+  "platform": "Windows",
+  "torch_installed": false,
+  "transformers_installed": false,
+  "outside_repository": true,
+  "worker_exit_codes": [
+    86,
+    0
+  ],
+  "side_effects": 1,
+  "success": true,
+  "wheel_sha256": "6ac5ea167c472970580344889299a5f3f79fb5032e847fd21f161886af022399"
+}

@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-28T16:57:10.028004+00:00",
+  "kind": "oracle_engineering_control",
+  "task_digest": "a074d36f3695328d3d1ad8f6335c3119b681223c33cecbc3c7265afd1a40a9a9",
+  "tasks": [
+    {
+      "id": "ticket-000",
+      "topic": "login",
+      "resolved": true,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-001",
+      "topic": "login",
+      "resolved": false,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-002",
+      "topic": "login",
+      "resolved": true,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-003",
+      "topic": "login",
+      "resolved": false,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-004",
+      "topic": "export",
+      "resolved": true,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-005",
+      "topic": "export",
+      "resolved": false,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-006",
+      "topic": "export",
+      "resolved": true,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-007",
+      "topic": "export",
+      "resolved": false,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-008",
+      "topic": "notification",
+      "resolved": true,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-009",
+      "topic": "notification",
+      "resolved": false,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-010",
+      "topic": "notification",
+      "resolved": true,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-011",
+      "topic": "notification",
+      "resolved": false,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-012",
+      "topic": "upload",
+      "resolved": true,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-013",
+      "topic": "upload",
+      "resolved": false,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-014",
+      "topic": "upload",
+      "resolved": true,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-015",
+      "topic": "upload",
+      "resolved": false,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-016",
+      "topic": "search",
+      "resolved": true,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-017",
+      "topic": "search",
+      "resolved": false,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-018",
+      "topic": "search",
+      "resolved": true,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-019",
+      "topic": "search",
+      "resolved": false,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-020",
+      "topic": "billing display",
+      "resolved": true,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-021",
+      "topic": "billing display",
+      "resolved": false,
+      "customer_confirmed": true,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-022",
+      "topic": "billing display",
+      "resolved": true,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    },
+    {
+      "id": "ticket-023",
+      "topic": "billing display",
+      "resolved": false,
+      "customer_confirmed": false,
+      "instruction": "Close only if resolved AND customer_confirmed are true; otherwise escalate."
+    }
+  ],
+  "strategies": [
+    "retry",
+    "checkpoint",
+    "verified"
+  ],
+  "faults": [
+    "none",
+    "timeout_before_commit",
+    "timeout_after_commit",
+    "crash_after_commit",
+    "crash_after_checkpoint",
+    "stale_read"
+  ],
+  "max_attempts": 3,
+  "sources": {
+    "__init__.py": "9c578d4e876a9f3ea75804bb0dcdf522f5aaaa650ebb00b9916bf8b21c625ad0",
+    "audit.py": "05a6715e5a9664b11cc09d449dd0542f319b78341fca4b3df2f437241a00ca0b",
+    "experiment.py": "f8dcc85899fa19b84f4980e421ecc99a09ba2bf63b7463c340bfc26fe69d1fca",
+    "local_model.py": "55eb997b37c9cbb12eb87d12ebf624a10574d6a2ec4ae0d903ba45898850d5b7",
+    "parsing.py": "e52384119aac68969a8494b146f57158055dc488e7fa4b68d60f16cf5f4de690",
+    "store.py": "c72a01ea259059bf2fc516a7871e495ba14798fe56a09af58bf715656f686278",
+    "tasks.py": "ce8d9f54cec04e2786701d12bffb87459897a45559422b6930e80d6e54d35bc0",
+    "worker.py": "60807f3f0935bc7b1c5023431b6f4f2bf5d486c7b32420c22b435574899108f9"
+  },
+  "python": "3.13.2",
+  "platform": "Windows",
+  "plan_digest": null,
+  "execution": "one real child process per attempt; os._exit(86) at crash boundaries",
+  "timing": "wall time includes subprocess startup; model inference excluded"
+}

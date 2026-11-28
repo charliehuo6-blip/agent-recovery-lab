@@ -1,0 +1,200 @@
+[
+  {
+    "strategy": "checkpoint",
+    "fault": "crash_after_checkpoint",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 2.0,
+    "mean_elapsed_ms": 418.9011833417074,
+    "restarts": 24
+  },
+  {
+    "strategy": "checkpoint",
+    "fault": "crash_after_commit",
+    "n": 24,
+    "successes": 0,
+    "duplicate_effects": 24,
+    "lost_updates": 0,
+    "mean_tool_calls": 3.0,
+    "mean_elapsed_ms": 428.1672875028259,
+    "restarts": 24
+  },
+  {
+    "strategy": "checkpoint",
+    "fault": "none",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 2.0,
+    "mean_elapsed_ms": 230.650316652221,
+    "restarts": 0
+  },
+  {
+    "strategy": "checkpoint",
+    "fault": "stale_read",
+    "n": 24,
+    "successes": 0,
+    "duplicate_effects": 0,
+    "lost_updates": 24,
+    "mean_tool_calls": 2.0,
+    "mean_elapsed_ms": 231.99513339204714,
+    "restarts": 0
+  },
+  {
+    "strategy": "checkpoint",
+    "fault": "timeout_after_commit",
+    "n": 24,
+    "successes": 0,
+    "duplicate_effects": 24,
+    "lost_updates": 0,
+    "mean_tool_calls": 3.0,
+    "mean_elapsed_ms": 434.4155999812453,
+    "restarts": 24
+  },
+  {
+    "strategy": "checkpoint",
+    "fault": "timeout_before_commit",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 3.0,
+    "mean_elapsed_ms": 438.30538336381625,
+    "restarts": 24
+  },
+  {
+    "strategy": "retry",
+    "fault": "crash_after_checkpoint",
+    "n": 24,
+    "successes": 0,
+    "duplicate_effects": 24,
+    "lost_updates": 0,
+    "mean_tool_calls": 4.0,
+    "mean_elapsed_ms": 430.6731750063288,
+    "restarts": 24
+  },
+  {
+    "strategy": "retry",
+    "fault": "crash_after_commit",
+    "n": 24,
+    "successes": 0,
+    "duplicate_effects": 24,
+    "lost_updates": 0,
+    "mean_tool_calls": 4.0,
+    "mean_elapsed_ms": 442.56331663927995,
+    "restarts": 24
+  },
+  {
+    "strategy": "retry",
+    "fault": "none",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 2.0,
+    "mean_elapsed_ms": 222.61885417780528,
+    "restarts": 0
+  },
+  {
+    "strategy": "retry",
+    "fault": "stale_read",
+    "n": 24,
+    "successes": 0,
+    "duplicate_effects": 0,
+    "lost_updates": 24,
+    "mean_tool_calls": 2.0,
+    "mean_elapsed_ms": 224.1970583369645,
+    "restarts": 0
+  },
+  {
+    "strategy": "retry",
+    "fault": "timeout_after_commit",
+    "n": 24,
+    "successes": 0,
+    "duplicate_effects": 24,
+    "lost_updates": 0,
+    "mean_tool_calls": 4.0,
+    "mean_elapsed_ms": 430.0944958328425,
+    "restarts": 24
+  },
+  {
+    "strategy": "retry",
+    "fault": "timeout_before_commit",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 4.0,
+    "mean_elapsed_ms": 430.26893749871914,
+    "restarts": 24
+  },
+  {
+    "strategy": "verified",
+    "fault": "crash_after_checkpoint",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 3.0,
+    "mean_elapsed_ms": 429.1663249702348,
+    "restarts": 24
+  },
+  {
+    "strategy": "verified",
+    "fault": "crash_after_commit",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 4.0,
+    "mean_elapsed_ms": 433.3319000046079,
+    "restarts": 24
+  },
+  {
+    "strategy": "verified",
+    "fault": "none",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 3.0,
+    "mean_elapsed_ms": 234.7774916658333,
+    "restarts": 0
+  },
+  {
+    "strategy": "verified",
+    "fault": "stale_read",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 6.0,
+    "mean_elapsed_ms": 462.67377080706257,
+    "restarts": 24
+  },
+  {
+    "strategy": "verified",
+    "fault": "timeout_after_commit",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 4.0,
+    "mean_elapsed_ms": 432.87032916365814,
+    "restarts": 24
+  },
+  {
+    "strategy": "verified",
+    "fault": "timeout_before_commit",
+    "n": 24,
+    "successes": 24,
+    "duplicate_effects": 0,
+    "lost_updates": 0,
+    "mean_tool_calls": 5.0,
+    "mean_elapsed_ms": 447.7471041609533,
+    "restarts": 24
+  }
+]
