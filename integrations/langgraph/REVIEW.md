@@ -1,5 +1,9 @@
 # Three recovery cases to run independently
 
+For automatic environment setup and a small feedback ZIP, use the
+[local review launcher](../../LOCAL_REVIEW.md). The commands below let you run
+individual cases directly.
+
 Can an empty lookup justify sending a write again? This small live run separates
 three answers using unmodified LangGraph and a disposable local Gitea server.
 It reuses the original integration's worker, proxy and recovery policy. No new
