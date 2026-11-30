@@ -1,3 +1,4 @@
 /experiments/gitea-v1/** -text
 /experiments/tool-boundaries-v1/** -text
 /experiments/huey-v1/** -text
+/experiments/recovery-review-*/** -text

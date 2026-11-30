@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-30",
+  "execution": "author local self-check, not independent reproduction",
+  "platform": "Windows",
+  "python": "3.13.2",
+  "gitea": "1.26.4",
+  "base_commit": "e84c44c075296321eff5187cfe5c5d3386407a5f",
+  "external_review": {
+    "url": "https://github.com/xbstack/langgraph-timeout-resume-side-effect-repro/issues/1#issuecomment-7273349760",
+    "kind": "README and scenario review; reviewer explicitly has not run the fixture"
+  },
+  "combined_and_individual_audits": {
+    "experiments/recovery-review-v2": {
+      "result": "PASS",
+      "cases": {
+        "pending": "PASS: empty lookup; no redispatch; original commits once",
+        "undispatched": "PASS: cancelled before claim/send; fresh recovery writes once",
+        "ambiguous": "PASS: zero writes; remains unresolved (availability limitation)"
+      },
+      "persisted_comments": 2,
+      "client_processes": 7
+    },
+    "experiments/recovery-review-single-pending": {
+      "result": "PASS",
+      "cases": {
+        "pending": "PASS: empty lookup; no redispatch; original commits once"
+      },
+      "persisted_comments": 1,
+      "client_processes": 3
+    },
+    "experiments/recovery-review-single-undispatched": {
+      "result": "PASS",
+      "cases": {
+        "undispatched": "PASS: cancelled before claim/send; fresh recovery writes once"
+      },
+      "persisted_comments": 1,
+      "client_processes": 2
+    },
+    "experiments/recovery-review-single-ambiguous": {
+      "result": "PASS",
+      "cases": {
+        "ambiguous": "PASS: zero writes; remains unresolved (availability limitation)"
+      },
+      "persisted_comments": 0,
+      "client_processes": 2
+    }
+  },
+  "individual_runs_without_pythonpath": [
+    {
+      "case": "pending",
+      "elapsed_seconds": 45.18,
+      "exit_code": 0,
+      "result": {
+        "result": "PASS",
+        "cases": {
+          "pending": "PASS: empty lookup; no redispatch; original commits once"
+        },
+        "persisted_comments": 1,
+        "client_processes": 3
+      }
+    },
+    {
+      "case": "undispatched",
+      "elapsed_seconds": 38.74,
+      "exit_code": 0,
+      "result": {
+        "result": "PASS",
+        "cases": {
+          "undispatched": "PASS: cancelled before claim/send; fresh recovery writes once"
+        },
+        "persisted_comments": 1,
+        "client_processes": 2
+      }
+    },
+    {
+      "case": "ambiguous",
+      "elapsed_seconds": 32.35,
+      "exit_code": 0,
+      "result": {
+        "result": "PASS",
+        "cases": {
+          "ambiguous": "PASS: zero writes; remains unresolved (availability limitation)"
+        },
+        "persisted_comments": 0,
+        "client_processes": 2
+      }
+    }
+  ],
+  "timing_note": "Per-case wall time includes server initialization and restart. Concurrent local work was present; these are setup estimates, not performance benchmarks.",
+  "unit_tests": 56,
+  "unit_test_seconds": 20.318,
+  "langgraph_tests": 7,
+  "langgraph_test_seconds": 4.1,
+  "ruff_check": "passed",
+  "ruff_format_check": "49 files passed",
+  "initial_environment_failure": "Sandboxed loopback connection timed out after server startup. Final live runs and process-based tests passed with local loopback and child processes allowed.",
+  "network": "Local IPv4 loopback only for experiment; no paid API, GPU or hosted runner",
+  "limitations": [
+    "No independent live reproduction yet",
+    "No Linux/macOS validation",
+    "Claim-before-send crash still remains unresolved",
+    "Local settlement is not remote fencing or atomic deduplication"
+  ]
+}

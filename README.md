@@ -8,7 +8,12 @@ evidence. No API key, GPU or server is required for this short route.
 
 **Independent review:** [Fixed-commit verification packet](verification/v1/README.md)
 includes a live reproduction route, acceptance criteria, portable result bundle
-and feedback template. External verification is still pending.
+and feedback template. Independent live reproduction is still pending.
+
+**Focused Gitea review:** [Run three independent recovery controls](integrations/langgraph/REVIEW.md).
+Check an empty lookup while the original write is pending, safe progress before
+dispatch, and the unresolved claim-before-send crash window. XBSTACK has provided
+technical feedback; this is not yet an independently reproduced result.
 
 ## New: Huey consumer crashes can lose tasks or duplicate replayed writes
 

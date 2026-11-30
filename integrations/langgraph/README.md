@@ -4,6 +4,10 @@ This integration reproduces the known asynchronous ToolNode sibling-lifetime iss
 and evaluates an application-level containment/reconciliation layer. Read the
 [contract and limits](../../research/tool-boundaries.md) before reusing the adapter.
 
+For a smaller live run, use the [three focused recovery controls](REVIEW.md).
+Each can run separately; they distinguish pending remote writes, cancellation
+before dispatch and an ambiguous claim-before-send crash.
+
 ## Reproduce
 
 Use Python 3.13.2 for the recorded environment. From the repository root, create a

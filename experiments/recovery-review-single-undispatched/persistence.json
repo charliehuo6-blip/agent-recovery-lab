@@ -1,0 +1,21 @@
+{
+  "server_restarted": true,
+  "sqlite_integrity": "ok",
+  "database_comments": [
+    {
+      "id": 1,
+      "issue_id": 1,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-0 -->"
+    }
+  ],
+  "version": "1.26.4",
+  "after_restart": {
+    "before_dispatch-guarded-0": [
+      {
+        "id": 1,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-0 -->",
+        "author": "recovery-lab"
+      }
+    ]
+  }
+}

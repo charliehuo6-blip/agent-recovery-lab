@@ -1,0 +1,9 @@
+{
+  "server_restarted": true,
+  "sqlite_integrity": "ok",
+  "database_comments": [],
+  "version": "1.26.4",
+  "after_restart": {
+    "claim_without_send-guarded-0": []
+  }
+}
