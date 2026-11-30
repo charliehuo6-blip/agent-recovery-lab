@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .venv/
+.venv-huey/
 .ruff_cache/
 .pytest_cache/
 dist/

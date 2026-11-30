@@ -1,0 +1,39 @@
+{
+  "huey_version": "3.5.4",
+  "python": "3.13.2",
+  "platform": "Windows",
+  "upstream_tag_commit": "5aba8d35a2504a35be46d39734d02eebb1471c62",
+  "upstream_sources": {
+    "api.py": "01981269abe2050b26287a1329a5a12fca1326ebeff0d4a96ffb03b01d3cef71",
+    "storage.py": "48fc84f5b9e808063787836a6017c80882b0218409f5ed28a1d042d6175b5b88",
+    "consumer.py": "45476e913f83c80772f408e8088d2afd39229053702d5a19c3ff93d0e1568916"
+  },
+  "repeats": 3,
+  "strategies": [
+    "native",
+    "replay",
+    "durable"
+  ],
+  "scenarios": [
+    "enqueue_gap",
+    "before_effect",
+    "inside_transaction",
+    "after_commit",
+    "success"
+  ],
+  "controls": [
+    "concurrent",
+    "conflict"
+  ],
+  "amount": 100,
+  "sources": {
+    "src/recovery_lab/ledger_outbox.py": "a33d7bff6c6c77bc83708ab143c09633e347515330387032a522c8eea11dc78a",
+    "integrations/huey/application.py": "dc7f21dc96afe0b875ba2e53e37a3bdfc712e469125b5ab5a727364679b7fc5b",
+    "integrations/huey/worker.py": "3aad3d88216a483a5ea1b919b70c2235913f65593e42fe328ae858eb5e801f2b",
+    "integrations/huey/run.py": "984ec73b8589597e8d7a33f67803d96fa5b29d537fef2de23e6942680e639220",
+    "integrations/huey/requirements.txt": "d893c042ed97872ef1974511e6186d7393f62eab7d891371b6695da82df01f58"
+  },
+  "fault": "consumer hard kill at event gate; producer enqueue gap uses os._exit(86)",
+  "effect": "local SQLite ledger posting; not an HTTP effect or real financial transaction",
+  "queue": "unmodified SqliteHuey; fsync=True; real thread consumer; task retries=1"
+}

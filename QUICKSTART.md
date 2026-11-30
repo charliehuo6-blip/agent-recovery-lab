@@ -135,6 +135,11 @@ Python/OS versions, the command that failed and the specific error.
 
 ## Go deeper
 
+- [Huey consumer crash recovery](integrations/huey/README.md): a separate small
+  local setup that runs real queue consumers, kills them at precise boundaries,
+  and compares native restart, replay and transactional recovery. It needs only
+  Huey plus this package; no server or model. A one-repeat run has 17 cases.
+
 - [Standalone test and proposed upstream contract](reproducers/README.md).
 - [Complete real Gitea experiment preparation and execution](integrations/langgraph/README.md).
   This is a separate, longer local run with a server binary and real HTTP writes.

@@ -1,0 +1,96 @@
+{
+  "formal": {
+    "episodes": 51,
+    "fresh_processes": 291,
+    "hard_killed_consumers": 27,
+    "strategies": {
+      "native": {
+        "cases": 15,
+        "completed_once": 3,
+        "missing_effect": 9,
+        "extra_postings": 0,
+        "committed_without_result": 3
+      },
+      "replay": {
+        "cases": 15,
+        "completed_once": 12,
+        "missing_effect": 0,
+        "extra_postings": 3,
+        "committed_without_result": 0
+      },
+      "durable": {
+        "cases": 15,
+        "completed_once": 15,
+        "missing_effect": 0,
+        "extra_postings": 0,
+        "committed_without_result": 0
+      }
+    },
+    "controls": {
+      "concurrent": 3,
+      "conflict": 3
+    }
+  },
+  "installed_package_check": {
+    "summary": {
+      "episodes": 17,
+      "fresh_processes": 97,
+      "hard_killed_consumers": 9,
+      "strategies": {
+        "native": {
+          "cases": 5,
+          "completed_once": 1,
+          "missing_effect": 3,
+          "extra_postings": 0,
+          "committed_without_result": 1
+        },
+        "replay": {
+          "cases": 5,
+          "completed_once": 4,
+          "missing_effect": 0,
+          "extra_postings": 1,
+          "committed_without_result": 0
+        },
+        "durable": {
+          "cases": 5,
+          "completed_once": 5,
+          "missing_effect": 0,
+          "extra_postings": 0,
+          "committed_without_result": 0
+        }
+      },
+      "controls": {
+        "concurrent": 1,
+        "conflict": 1
+      }
+    },
+    "elapsed_seconds": 54.74,
+    "non_editable": true,
+    "installed_ledger_source_matches_checkout": true,
+    "setup": "fresh virtual environment; hash-pinned Huey; local wheel installation; offline cache"
+  },
+  "upstream_source_verification": {
+    "api.py": {
+      "sha256": "01981269abe2050b26287a1329a5a12fca1326ebeff0d4a96ffb03b01d3cef71",
+      "matches_tag": true
+    },
+    "storage.py": {
+      "sha256": "48fc84f5b9e808063787836a6017c80882b0218409f5ed28a1d042d6175b5b88",
+      "matches_tag": true
+    },
+    "consumer.py": {
+      "sha256": "45476e913f83c80772f408e8088d2afd39229053702d5a19c3ff93d0e1568916",
+      "matches_tag": true
+    }
+  },
+  "unit_tests": 44,
+  "unit_failures": 0,
+  "lint_and_format": "passed",
+  "reaudited_historical_cases": {
+    "tool_boundaries": 39,
+    "gitea": 71
+  },
+  "historical_reports": "unchanged and verified",
+  "execution": "local Windows CPU; no network services or model calls",
+  "external_review": false
+}

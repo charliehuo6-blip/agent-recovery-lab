@@ -6,7 +6,31 @@
 Run real ToolNode cancellation controls on a CPU, then audit the saved Gitea
 evidence. No API key, GPU or server is required for this short route.
 
-## Latest: a failed LangGraph tool batch can still write
+## New: Huey consumer crashes can lose tasks or duplicate replayed writes
+
+An unmodified **SqliteHuey 3.5.4** consumer runs a local ledger task. Kill its
+process after dequeue and the job is lost, even with task retries configured.
+Replay after the ledger commit and the same logical credit can be written twice.
+This is a reproduction of Huey's documented delivery boundary, not a new upstream bug.
+
+| Five scenarios × three repetitions | Native restart | Blind replay | Durable intent + transactional receipt |
+| --- | ---: | ---: | ---: |
+| Completed once with a receipt | 3/15 | 12/15 | 15/15 |
+| Missing postings | 9 | 0 | 0 |
+| Extra postings | 0 | 3 | 0 |
+| Committed but no completion result | 3 | 0 | 0 |
+
+The improvement records intent before enqueue and commits the local write and its
+receipt in one SQLite transaction. The result covers **51 cases**, including
+concurrent duplicate deliveries and payload conflicts. The effect is a controlled
+local ledger write; remote HTTP effects require the different reconciliation
+policy demonstrated below. The original missing Huey result remains missing;
+the durable strategy uses its application receipt as the completion authority.
+
+[Run the Huey case locally](integrations/huey/README.md) ·
+[Results and limits](reports/huey-results.md) · [Evidence](experiments/huey-v1)
+
+## LangGraph: a failed tool batch can still write
 
 An application-level follow-up to the existing
 [LangGraph #9678](https://github.com/langchain-ai/langgraph/issues/9678) report,
