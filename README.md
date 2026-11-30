@@ -49,6 +49,11 @@ tests and seven actual ToolNode integration tests; an independent
 [installed-package check](reports/tool-boundaries-installation.json) passes the same
 seven integration tests. The historical experiments below were reaudited unchanged.
 
+A [standalone repeated-cancellation regression](reproducers/README.md) is available
+for upstream review. It reproduces interrupted cleanup without this project's
+adapter or a server, with single-cancel and application-containment controls.
+The cleanup contract is proposed and has not been approved by upstream maintainers.
+
 ## Real-application follow-up: Gitea
 
 The lab now includes an **unmodified Gitea 1.26.4 application** running locally.
