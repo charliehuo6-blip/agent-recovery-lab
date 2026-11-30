@@ -24,12 +24,16 @@ pending-state recovery in a pinned linkding checkout. The study includes
 12 service-writer cases, eight consumer/producer cases, and 90 passing tests
 on the patched source. linkding's existing startup lock flush is preserved.
 
-The overlapping-producer controls also expose a separate same-second filename
-collision, which remains unresolved by this patch. All verification is local;
-there is no upstream acceptance or independent reproduction yet.
+The same-second filename collision now has a separate proposed fix. A four-version
+consumer comparison isolates each change: atomic completion repairs recovery;
+asset-specific filenames preserve both payloads. Both together pass both checks,
+and the combined related suite passes 95 tests. The original failure evidence is
+retained. All verification is local; there is no upstream acceptance or independent
+reproduction yet.
 
 [Reproduce the application case](integrations/linkding/README.md) ·
-[Results and limitations](reports/linkding-recovery.md)
+[Results and limitations](reports/linkding-recovery.md) ·
+[Review the two independent fixes](integrations/linkding/PATCH_REVIEW.md)
 
 ## Huey consumer crashes can lose tasks or duplicate replayed writes
 

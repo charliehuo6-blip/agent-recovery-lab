@@ -1,0 +1,15 @@
+{
+  "hash_scheme": "SHA-256 after CRLF to LF normalization",
+  "files": {
+    "integrations/linkding/consumer_matrix.py": "44e4a74e5e0e2f88b1c199037e235c6627de8830de332a9d2d260253446765e6",
+    "integrations/linkding/consumer_probe.py": "e820ab42c072eaeef0d49f5e25e5a0d6f4bb916daa7bd608011d19d7d44713dd",
+    "integrations/linkding/process_probe.py": "3162b0b219ba7e63ffdf7f8e05693a65dd5aa01632443238da2a96e6bd77fba8",
+    "integrations/linkding/PATCH_REVIEW.md": "69f514e8d4f5823aa4a96736c474074c5cf14d5f0aa36f33bc510838caad73a2",
+    "integrations/linkding/requirements.txt": "81b9b93d71900c91447372cebf19d23c6f1199b00f6b3427e7c279213ea202d8",
+    "scripts/audit_linkding_fixes.py": "abc81e48ade52cb7f022586ebec8a5bd106bef6df42d5c8ab0dd8d523c1484f2",
+    "integrations/linkding/patches/01-atomic-html-completion.patch": "4eef5fcfed2f1e3d31ceeb30d0b60edab9728fb307b5158100c750d31599aa7b",
+    "integrations/linkding/patches/02-asset-filename-identity.patch": "5103c098ba8535eaaeb4f393b8b7d303d803c9abd3ed1b562b8d0ae852bb2014",
+    "experiments/linkding-v2/consumer-results.json": "6b0b3b223264d0b4d76502f427ce9b61b515d63c13dfb58ab8693dd4b05ff8b4",
+    "experiments/linkding-v2/test-results.json": "892ecdb5de6a96d9ccdcc39a479e6a6320a7103d172c337cc13a2212da858c8f"
+  }
+}

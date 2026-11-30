@@ -1,0 +1,505 @@
+{
+  "cases": [
+    {
+      "case": "baseline_restart_flush",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170235_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170235_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok",
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_same_second",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170245_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170245_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok",
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "atomic_restart_flush",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170256_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok",
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "atomic_same_second",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170308_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170308_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok",
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "filename_restart_flush",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170318_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170318_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok",
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "filename_same_second",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170329_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170329_2_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "database_integrity": "ok",
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_restart_flush",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170339_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "database_integrity": "ok",
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_same_second",
+      "before": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "database_integrity": "ok"
+      },
+      "after": {
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170350_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-11-30_170350_2_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "database_integrity": "ok",
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    }
+  ],
+  "source_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "platform": "Windows",
+  "python": "3.13.2",
+  "django": "6.0.7",
+  "huey": "2.5.5",
+  "one_uninterrupted_run": true,
+  "independent_verification": false
+}
