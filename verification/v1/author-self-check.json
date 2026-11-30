@@ -1,0 +1,51 @@
+{
+  "packet_version": 1,
+  "subject_commit": "b51b57c088082246b8ca24d4c91791253d83eba3",
+  "audit": "passed",
+  "summary": {
+    "episodes": 17,
+    "fresh_processes": 97,
+    "hard_killed_consumers": 9,
+    "strategies": {
+      "native": {
+        "cases": 5,
+        "completed_once": 1,
+        "missing_effect": 3,
+        "extra_postings": 0,
+        "committed_without_result": 1
+      },
+      "replay": {
+        "cases": 5,
+        "completed_once": 4,
+        "missing_effect": 0,
+        "extra_postings": 1,
+        "committed_without_result": 0
+      },
+      "durable": {
+        "cases": 5,
+        "completed_once": 5,
+        "missing_effect": 0,
+        "extra_postings": 0,
+        "committed_without_result": 0
+      }
+    },
+    "controls": {
+      "concurrent": 1,
+      "conflict": 1
+    }
+  },
+  "execution_environment": {
+    "python": "3.13.2",
+    "platform": "Windows",
+    "huey_version": "3.5.4"
+  },
+  "elapsed_seconds": 57.69,
+  "independent_execution": "not_attested_by_collector",
+  "evidence_sha256": {
+    "episodes.jsonl": "d91ef1f48b4cdc320cd7641735a4f19ef3623fd70921f1d41317592ec1460dfa",
+    "protocol.json": "9d9525c2e47fe8b9e4c86bc257a493f9499214a204ddeeb19724da19450a55d7",
+    "status.json": "399bc25c29dfb800b3b6d749007c0d5d02b2df0ef8e34b63b417119a5b651a1c",
+    "manifest.json": "b465257f041161f2d1b01fe6334e8be7205c3c58328f9ab21338acb485739697"
+  },
+  "collector_sha256": "c871ef1b6f96a5b1e2f3503526febfc0fbcd963251ece114f18e455d080d3888"
+}

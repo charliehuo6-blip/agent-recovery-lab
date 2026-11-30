@@ -1,0 +1,24 @@
+{
+  "kind": "author local self-check; not independent verification",
+  "subject_commit": "b51b57c088082246b8ca24d4c91791253d83eba3",
+  "setup": "detached clean worktree; fresh virtual environment; hash-pinned Huey; non-editable package; offline uv cache",
+  "live_cases": 17,
+  "elapsed_seconds": 57.69,
+  "environment": {
+    "python": "3.13.2",
+    "platform": "Windows",
+    "huey_version": "3.5.4"
+  },
+  "collector_contract_tests": 6,
+  "collector_contract_failures": 0,
+  "exported_bundle_reaudited": true,
+  "exported_evidence_hashes_verified": true,
+  "bundle_allowlist_and_path_scan": "passed",
+  "external_reviews_received": 0,
+  "outreach_sent": false,
+  "sources": {
+    "verification/v1/collect.py": "c871ef1b6f96a5b1e2f3503526febfc0fbcd963251ece114f18e455d080d3888",
+    "verification/v1/protocol.json": "dc5eb2963df26e4cdc91fdd45f7010c4ef93312e3703d20eb5d6d3ba932ed7cc",
+    "tests/test_verification_packet.py": "25d2bce37b6372dd0c9ed50f35f257ba29420c54c758af37181bd42d8cbaa13a"
+  }
+}

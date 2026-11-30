@@ -1,0 +1,17 @@
+{
+  "packet_version": 1,
+  "subject_commit": "b51b57c088082246b8ca24d4c91791253d83eba3",
+  "primary_case": "Huey one-repeat live crash matrix",
+  "expected": {
+    "episodes": 17,
+    "fresh_processes": 97,
+    "hard_killed_consumers": 9,
+    "strategies": {
+      "native": {"cases": 5, "completed_once": 1, "missing_effect": 3, "extra_postings": 0, "committed_without_result": 1},
+      "replay": {"cases": 5, "completed_once": 4, "missing_effect": 0, "extra_postings": 1, "committed_without_result": 0},
+      "durable": {"cases": 5, "completed_once": 5, "missing_effect": 0, "extra_postings": 0, "committed_without_result": 0}
+    },
+    "controls": {"concurrent": 1, "conflict": 1}
+  },
+  "external_validation_status": "not_yet_received"
+}

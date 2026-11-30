@@ -6,6 +6,10 @@
 Run real ToolNode cancellation controls on a CPU, then audit the saved Gitea
 evidence. No API key, GPU or server is required for this short route.
 
+**Independent review:** [Fixed-commit verification packet](verification/v1/README.md)
+includes a live reproduction route, acceptance criteria, portable result bundle
+and feedback template. External verification is still pending.
+
 ## New: Huey consumer crashes can lose tasks or duplicate replayed writes
 
 An unmodified **SqliteHuey 3.5.4** consumer runs a local ledger task. Kill its
