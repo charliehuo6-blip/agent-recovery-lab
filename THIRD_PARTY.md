@@ -18,3 +18,11 @@ distributed by [Gitea](https://dl.gitea.com/gitea/1.26.4/). Gitea's source is
 binary nor source is redistributed here. The repository includes original adapter
 code and synthetic comments recorded through Gitea's API, with a binary fingerprint
 and reproduction instructions. Gitea maintainers have not reviewed or endorsed this study.
+
+The tool-boundary follow-up uses LangGraph and langgraph-prebuilt (MIT),
+langchain-core (MIT), HTTPX (BSD-3-Clause), and the pinned dependency environment.
+The original asynchronous sibling-lifetime problem and cancellation/draining idea
+come from [LangGraph #9678](https://github.com/langchain-ai/langgraph/issues/9678),
+reported by `jjhong011001` and discussed by other contributors. Original framework
+source is not redistributed or patched. The application adapter, local Gitea
+boundary experiment and audit are distinct from the proposed upstream repair.

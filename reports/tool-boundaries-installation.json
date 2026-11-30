@@ -1,0 +1,8 @@
+{
+  "isolated_wheel_install": true,
+  "wheel_sha256": "a861da2918e52b654cbcddd44e98278c6de0600d9d52264cbe8054ec5c1dbb34",
+  "integration_tests": "7 passed",
+  "source_imports_disabled": true,
+  "wheel_distributed": false,
+  "note": "Git tag identifies integration revision; original core package version retained for frozen historical evidence."
+}

@@ -2,6 +2,53 @@
 
 **A tool commits a write. The agent crashes before recording success. What happens on retry?**
 
+## Latest: a failed LangGraph tool batch can still write
+
+An application-level follow-up to the existing
+[LangGraph #9678](https://github.com/langchain-ai/langgraph/issues/9678) report,
+using **unmodified LangGraph 1.2.24 and a real local Gitea 1.26.4 server**.
+One asynchronous tool fails while its sibling is waiting, sending, or awaiting
+acknowledgement of a real comment write. Recovery runs in fresh client processes.
+
+| Failure-path outcome (9 cases per strategy) | Original ToolNode + retry | Local cancellation/draining + retry | Draining + durable operation journal |
+| --- | ---: | ---: | ---: |
+| Sibling active after graph error reached caller | 9 | 0 | 0 |
+| Extra persisted comments after recovery | 9 | 6 | 0 |
+
+**Cancelling a coroutine is not cancelling a remote write.** The application layer
+records intent before dispatch and refuses to resend an unresolved operation just
+because a lookup is empty. In three cases, an early lookup found no comment while
+the original request was still pending; after Gitea committed it, a new process
+recovered the exact receipt without another POST.
+
+That policy has a cost: three clients crashed after recording intent but before
+sending. Recovery refused rather than guessing, leaving zero comments and an
+unresolved task. These refusals are retained, not counted as successful completion.
+
+The complete study has **39 cases, 72 fresh client processes and 51 persisted
+comments**, with database and HTTP agreement after Gitea restart. Nine normal-success
+controls each write once. Separate tests cover parallel tool completion, handled
+errors, interrupt/resume, repeated cancellation and journal conflicts.
+
+The original bug and local cancellation proposal belong to the upstream discussion.
+This project adds application-level containment, conservative reconciliation and
+auditable real-service boundary tests; it does not claim an accepted upstream fix,
+distributed exactly-once execution, production incident rates or model evaluation.
+
+[Results](reports/tool-boundaries.md) · [Design and limits](research/tool-boundaries.md)
+· [Run locally](integrations/langgraph/README.md) · [Evidence](experiments/tool-boundaries-v1)
+
+```sh
+python scripts/audit_tool_boundaries.py experiments/tool-boundaries-v1
+python scripts/report_tool_boundaries.py --check
+```
+
+These offline checks use only the Python standard library.
+The [validation record](reports/tool-boundaries-validation.json) covers 33 project
+tests and seven actual ToolNode integration tests; an independent
+[installed-package check](reports/tool-boundaries-installation.json) passes the same
+seven integration tests. The historical experiments below were reaudited unchanged.
+
 ## Real-application follow-up: Gitea
 
 The lab now includes an **unmodified Gitea 1.26.4 application** running locally.

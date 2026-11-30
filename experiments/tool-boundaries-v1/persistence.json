@@ -1,0 +1,594 @@
+{
+  "server_restarted": true,
+  "sqlite_integrity": "ok",
+  "database_comments": [
+    {
+      "id": 1,
+      "issue_id": 1,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-0 -->"
+    },
+    {
+      "id": 2,
+      "issue_id": 1,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-0 -->"
+    },
+    {
+      "id": 3,
+      "issue_id": 2,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-settled-0 -->"
+    },
+    {
+      "id": 4,
+      "issue_id": 3,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-0 -->"
+    },
+    {
+      "id": 5,
+      "issue_id": 4,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-0 -->"
+    },
+    {
+      "id": 6,
+      "issue_id": 4,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-0 -->"
+    },
+    {
+      "id": 7,
+      "issue_id": 5,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-0 -->"
+    },
+    {
+      "id": 8,
+      "issue_id": 5,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-0 -->"
+    },
+    {
+      "id": 9,
+      "issue_id": 6,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-guarded-0 -->"
+    },
+    {
+      "id": 10,
+      "issue_id": 7,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-0 -->"
+    },
+    {
+      "id": 11,
+      "issue_id": 7,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-0 -->"
+    },
+    {
+      "id": 12,
+      "issue_id": 8,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-0 -->"
+    },
+    {
+      "id": 13,
+      "issue_id": 8,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-0 -->"
+    },
+    {
+      "id": 14,
+      "issue_id": 9,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-guarded-0 -->"
+    },
+    {
+      "id": 15,
+      "issue_id": 10,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-baseline-0 -->"
+    },
+    {
+      "id": 16,
+      "issue_id": 11,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-settled-0 -->"
+    },
+    {
+      "id": 17,
+      "issue_id": 12,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-guarded-0 -->"
+    },
+    {
+      "id": 18,
+      "issue_id": 13,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-1 -->"
+    },
+    {
+      "id": 19,
+      "issue_id": 13,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-1 -->"
+    },
+    {
+      "id": 20,
+      "issue_id": 14,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-settled-1 -->"
+    },
+    {
+      "id": 21,
+      "issue_id": 15,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-1 -->"
+    },
+    {
+      "id": 22,
+      "issue_id": 16,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-1 -->"
+    },
+    {
+      "id": 23,
+      "issue_id": 16,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-1 -->"
+    },
+    {
+      "id": 24,
+      "issue_id": 17,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-1 -->"
+    },
+    {
+      "id": 25,
+      "issue_id": 17,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-1 -->"
+    },
+    {
+      "id": 26,
+      "issue_id": 18,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-guarded-1 -->"
+    },
+    {
+      "id": 27,
+      "issue_id": 19,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-1 -->"
+    },
+    {
+      "id": 28,
+      "issue_id": 19,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-1 -->"
+    },
+    {
+      "id": 29,
+      "issue_id": 20,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-1 -->"
+    },
+    {
+      "id": 30,
+      "issue_id": 20,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-1 -->"
+    },
+    {
+      "id": 31,
+      "issue_id": 21,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-guarded-1 -->"
+    },
+    {
+      "id": 32,
+      "issue_id": 22,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-baseline-1 -->"
+    },
+    {
+      "id": 33,
+      "issue_id": 23,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-settled-1 -->"
+    },
+    {
+      "id": 34,
+      "issue_id": 24,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-guarded-1 -->"
+    },
+    {
+      "id": 35,
+      "issue_id": 25,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-2 -->"
+    },
+    {
+      "id": 36,
+      "issue_id": 25,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-2 -->"
+    },
+    {
+      "id": 37,
+      "issue_id": 26,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-settled-2 -->"
+    },
+    {
+      "id": 38,
+      "issue_id": 27,
+      "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-2 -->"
+    },
+    {
+      "id": 39,
+      "issue_id": 28,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-2 -->"
+    },
+    {
+      "id": 40,
+      "issue_id": 28,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-2 -->"
+    },
+    {
+      "id": 41,
+      "issue_id": 29,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-2 -->"
+    },
+    {
+      "id": 42,
+      "issue_id": 29,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-2 -->"
+    },
+    {
+      "id": 43,
+      "issue_id": 30,
+      "body": "Recovery write\n\n<!-- recovery-lab:accepted-guarded-2 -->"
+    },
+    {
+      "id": 44,
+      "issue_id": 31,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-2 -->"
+    },
+    {
+      "id": 45,
+      "issue_id": 31,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-2 -->"
+    },
+    {
+      "id": 46,
+      "issue_id": 32,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-2 -->"
+    },
+    {
+      "id": 47,
+      "issue_id": 32,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-2 -->"
+    },
+    {
+      "id": 48,
+      "issue_id": 33,
+      "body": "Recovery write\n\n<!-- recovery-lab:committed-guarded-2 -->"
+    },
+    {
+      "id": 49,
+      "issue_id": 34,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-baseline-2 -->"
+    },
+    {
+      "id": 50,
+      "issue_id": 35,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-settled-2 -->"
+    },
+    {
+      "id": 51,
+      "issue_id": 36,
+      "body": "Recovery write\n\n<!-- recovery-lab:success-guarded-2 -->"
+    }
+  ],
+  "version": "1.26.4",
+  "after_restart": {
+    "before_dispatch-baseline-0": [
+      {
+        "id": 1,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-0 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 2,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-settled-0": [
+      {
+        "id": 3,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-settled-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-guarded-0": [
+      {
+        "id": 4,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-baseline-0": [
+      {
+        "id": 5,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-0 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 6,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-settled-0": [
+      {
+        "id": 7,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-0 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 8,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-guarded-0": [
+      {
+        "id": 9,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-guarded-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-baseline-0": [
+      {
+        "id": 10,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-0 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 11,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-settled-0": [
+      {
+        "id": 12,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-0 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 13,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-guarded-0": [
+      {
+        "id": 14,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-guarded-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-baseline-0": [
+      {
+        "id": 15,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-baseline-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-settled-0": [
+      {
+        "id": 16,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-settled-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-guarded-0": [
+      {
+        "id": 17,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-guarded-0 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-baseline-1": [
+      {
+        "id": 18,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-1 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 19,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-settled-1": [
+      {
+        "id": 20,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-settled-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-guarded-1": [
+      {
+        "id": 21,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-baseline-1": [
+      {
+        "id": 22,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-1 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 23,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-settled-1": [
+      {
+        "id": 24,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-1 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 25,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-guarded-1": [
+      {
+        "id": 26,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-guarded-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-baseline-1": [
+      {
+        "id": 27,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-1 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 28,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-settled-1": [
+      {
+        "id": 29,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-1 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 30,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-guarded-1": [
+      {
+        "id": 31,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-guarded-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-baseline-1": [
+      {
+        "id": 32,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-baseline-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-settled-1": [
+      {
+        "id": 33,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-settled-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-guarded-1": [
+      {
+        "id": 34,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-guarded-1 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-baseline-2": [
+      {
+        "id": 35,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-2 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 36,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-baseline-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-settled-2": [
+      {
+        "id": 37,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-settled-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "before_dispatch-guarded-2": [
+      {
+        "id": 38,
+        "body": "Recovery write\n\n<!-- recovery-lab:before_dispatch-guarded-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-baseline-2": [
+      {
+        "id": 39,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-2 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 40,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-baseline-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-settled-2": [
+      {
+        "id": 41,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-2 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 42,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-settled-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "accepted-guarded-2": [
+      {
+        "id": 43,
+        "body": "Recovery write\n\n<!-- recovery-lab:accepted-guarded-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-baseline-2": [
+      {
+        "id": 44,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-2 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 45,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-baseline-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-settled-2": [
+      {
+        "id": 46,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-2 -->",
+        "author": "recovery-lab"
+      },
+      {
+        "id": 47,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-settled-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "committed-guarded-2": [
+      {
+        "id": 48,
+        "body": "Recovery write\n\n<!-- recovery-lab:committed-guarded-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-baseline-2": [
+      {
+        "id": 49,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-baseline-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-settled-2": [
+      {
+        "id": 50,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-settled-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "success-guarded-2": [
+      {
+        "id": 51,
+        "body": "Recovery write\n\n<!-- recovery-lab:success-guarded-2 -->",
+        "author": "recovery-lab"
+      }
+    ],
+    "claim_without_send-guarded-0": [],
+    "claim_without_send-guarded-1": [],
+    "claim_without_send-guarded-2": []
+  }
+}

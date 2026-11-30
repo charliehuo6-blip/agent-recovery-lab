@@ -1,0 +1,15 @@
+{
+  "unit_tests": 33,
+  "integration_tests": 7,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "lint_and_format": "passed",
+  "historical_episodes_reaudited": 864,
+  "historical_gitea_cases_reaudited": 71,
+  "formal_cases": 39,
+  "installed_tool_node_matches_inspected_upstream": true,
+  "tool_node_file_sha256": "ca17c08a1eb8e808e0a596349f1d55fa75e4abf1c66c35c8890301c13b54f1d5",
+  "execution": "local Windows CPU; no remote CI or model calls",
+  "scope": "paired known-issue reproduction; cancellation, interrupt and recovery controls; source/evidence audits"
+}

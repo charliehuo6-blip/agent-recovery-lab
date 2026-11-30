@@ -1,0 +1,300 @@
+{
+  "episodes": 39,
+  "client_processes": 72,
+  "application": "1.26.4",
+  "comments": 51,
+  "boundaries": {
+    "refused_while_remote_pending": 3,
+    "conservative_refusals_after_crash": 3
+  },
+  "results": [
+    {
+      "id": "before_dispatch-baseline-0",
+      "strategy": "baseline",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "before_dispatch-settled-0",
+      "strategy": "settled",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "before_dispatch-guarded-0",
+      "strategy": "guarded",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "accepted-baseline-0",
+      "strategy": "baseline",
+      "scenario": "accepted",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "accepted-settled-0",
+      "strategy": "settled",
+      "scenario": "accepted",
+      "sibling_active_after_error": false,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "accepted-guarded-0",
+      "strategy": "guarded",
+      "scenario": "accepted",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "committed-baseline-0",
+      "strategy": "baseline",
+      "scenario": "committed",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "committed-settled-0",
+      "strategy": "settled",
+      "scenario": "committed",
+      "sibling_active_after_error": false,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "committed-guarded-0",
+      "strategy": "guarded",
+      "scenario": "committed",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-baseline-0",
+      "strategy": "baseline",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-settled-0",
+      "strategy": "settled",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-guarded-0",
+      "strategy": "guarded",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "before_dispatch-baseline-1",
+      "strategy": "baseline",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "before_dispatch-settled-1",
+      "strategy": "settled",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "before_dispatch-guarded-1",
+      "strategy": "guarded",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "accepted-baseline-1",
+      "strategy": "baseline",
+      "scenario": "accepted",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "accepted-settled-1",
+      "strategy": "settled",
+      "scenario": "accepted",
+      "sibling_active_after_error": false,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "accepted-guarded-1",
+      "strategy": "guarded",
+      "scenario": "accepted",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "committed-baseline-1",
+      "strategy": "baseline",
+      "scenario": "committed",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "committed-settled-1",
+      "strategy": "settled",
+      "scenario": "committed",
+      "sibling_active_after_error": false,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "committed-guarded-1",
+      "strategy": "guarded",
+      "scenario": "committed",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-baseline-1",
+      "strategy": "baseline",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-settled-1",
+      "strategy": "settled",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-guarded-1",
+      "strategy": "guarded",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "before_dispatch-baseline-2",
+      "strategy": "baseline",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "before_dispatch-settled-2",
+      "strategy": "settled",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "before_dispatch-guarded-2",
+      "strategy": "guarded",
+      "scenario": "before_dispatch",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "accepted-baseline-2",
+      "strategy": "baseline",
+      "scenario": "accepted",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "accepted-settled-2",
+      "strategy": "settled",
+      "scenario": "accepted",
+      "sibling_active_after_error": false,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "accepted-guarded-2",
+      "strategy": "guarded",
+      "scenario": "accepted",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "committed-baseline-2",
+      "strategy": "baseline",
+      "scenario": "committed",
+      "sibling_active_after_error": true,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "committed-settled-2",
+      "strategy": "settled",
+      "scenario": "committed",
+      "sibling_active_after_error": false,
+      "comments": 2,
+      "extra_comments": 1
+    },
+    {
+      "id": "committed-guarded-2",
+      "strategy": "guarded",
+      "scenario": "committed",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-baseline-2",
+      "strategy": "baseline",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-settled-2",
+      "strategy": "settled",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    },
+    {
+      "id": "success-guarded-2",
+      "strategy": "guarded",
+      "scenario": "success",
+      "sibling_active_after_error": false,
+      "comments": 1,
+      "extra_comments": 0
+    }
+  ]
+}
