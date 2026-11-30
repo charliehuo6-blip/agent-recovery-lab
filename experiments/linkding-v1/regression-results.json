@@ -1,0 +1,487 @@
+{
+  "runs": [
+    {
+      "name": "baseline_regression",
+      "tests": 3,
+      "failures": 2,
+      "errors": 0,
+      "seconds": 8.454,
+      "cases": [
+        {
+          "name": "test_interrupted_first_snapshot_stays_pending",
+          "class": "bookmarks.tests.test_atomic_snapshot_completion.AtomicSnapshotCompletionTests",
+          "outcome": "failed"
+        },
+        {
+          "name": "test_interrupted_replacement_preserves_previous_pointer",
+          "class": "bookmarks.tests.test_atomic_snapshot_completion.AtomicSnapshotCompletionTests",
+          "outcome": "failed"
+        },
+        {
+          "name": "test_normal_completion_updates_both_rows",
+          "class": "bookmarks.tests.test_atomic_snapshot_completion.AtomicSnapshotCompletionTests",
+          "outcome": "passed"
+        }
+      ]
+    },
+    {
+      "name": "patched_related_suite",
+      "tests": 90,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 220.041,
+      "cases": [
+        {
+          "name": "test_create_html_snapshot_should_create_pending_asset",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_html_snapshot_should_not_create_asset_when_background_tasks_are_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_html_snapshot_should_not_create_asset_when_single_file_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_html_snapshot_should_not_process_when_task_is_running",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_html_snapshot_should_process_pending_assets",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_html_snapshots_should_not_process_when_task_is_running",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_html_snapshots_should_process_pending_assets",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_missing_html_snapshots",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_missing_html_snapshots_respects_current_user",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_web_archive_snapshot_should_force_update_snapshot",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_web_archive_snapshot_should_handle_missing_bookmark_id",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_web_archive_snapshot_should_not_run_when_background_tasks_are_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_web_archive_snapshot_should_not_run_when_web_archive_integration_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_web_archive_snapshot_should_not_save_stale_bookmark_data",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_web_archive_snapshot_should_skip_if_snapshot_exists",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_web_archive_snapshot_should_update_snapshot_url",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_favicon_should_create_favicon_file",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_favicon_should_handle_missing_bookmark",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_favicon_should_not_run_when_background_tasks_are_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_favicon_should_not_run_when_favicon_feature_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_favicon_should_not_save_stale_bookmark_data",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_favicon_should_update_favicon_file",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_preview_image_should_create_preview_image_file",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_preview_image_should_handle_missing_bookmark",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_preview_image_should_not_run_when_background_tasks_are_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_preview_image_should_not_run_when_preview_image_feature_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_preview_image_should_not_save_stale_bookmark_data",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_preview_image_should_set_blank_when_none_is_returned",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_load_preview_image_should_update_preview_image_file",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_continue_after_error",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_create_snapshots_in_sequence",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_ignore_non_snapshot_assets",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_ignore_processed_assets",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_not_create_snapshots_when_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_not_run_in_parallel",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_pick_up_assets_created_before_releasing_lock",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_process_html_snapshots_should_pick_up_assets_created_while_processing",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_refresh_metadata_task_called_when_background_tasks_enabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_refresh_metadata_task_not_called_when_background_tasks_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_refresh_metadata_task_should_handle_missing_bookmark",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_refresh_metadata_updates_title_description",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_favicons_should_load_favicon_for_all_bookmarks_without_favicon",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_favicons_should_not_run_when_background_tasks_are_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_favicons_should_not_run_when_favicon_feature_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_favicons_should_only_update_user_owned_bookmarks",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_previews_should_load_preview_for_all_bookmarks_without_preview",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_previews_should_not_run_when_background_tasks_are_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_previews_should_not_run_when_preview_feature_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_bookmarks_without_previews_should_only_update_user_owned_bookmarks",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_refresh_favicons_should_not_run_when_background_tasks_are_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_refresh_favicons_should_not_run_when_favicon_feature_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_refresh_favicons_should_not_run_when_refresh_is_disabled",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_refresh_favicons_should_only_update_user_owned_bookmarks",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_schedule_refresh_favicons_should_update_favicon_for_all_bookmarks",
+          "class": "bookmarks.tests.test_bookmarks_tasks.BookmarkTasksTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_pdf_snapshot",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_pdf_snapshot_fails_when_content_length_exceeds_limit",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_pdf_snapshot_fails_when_download_exceeds_limit",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_pdf_snapshot_failure",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot_asset",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot_fails_for_blocked_address",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot_failure",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot_failure_does_not_update_latest_snapshot",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot_falls_back_to_singlefile_when_detection_fails",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot_truncates_asset_file_name",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_create_snapshot_updates_bookmark_latest_snapshot",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_open_asset_file",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_open_asset_file_gzip",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_open_asset_file_missing_file",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_remove_asset",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_remove_latest_snapshot_updates_bookmark",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_remove_non_latest_snapshot_does_not_affect_bookmark",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_stream_asset_file",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_stream_asset_file_closes_file_with_response",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_stream_asset_file_gzip_in_chunks",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_stream_asset_file_in_chunks",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_stream_asset_file_missing_file",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_asset",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_asset_failure",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_asset_truncates_asset_file_name",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_asset_with_non_ascii_file_name",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_gzip_asset",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_snapshot",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_snapshot_failure",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_snapshot_failure_does_not_update_latest_snapshot",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_snapshot_truncates_asset_file_name",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_upload_snapshot_updates_bookmark_latest_snapshot",
+          "class": "bookmarks.tests.test_assets_service.AssetServiceTestCase",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_interrupted_first_snapshot_stays_pending",
+          "class": "bookmarks.tests.test_atomic_snapshot_completion.AtomicSnapshotCompletionTests",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_interrupted_replacement_preserves_previous_pointer",
+          "class": "bookmarks.tests.test_atomic_snapshot_completion.AtomicSnapshotCompletionTests",
+          "outcome": "passed"
+        },
+        {
+          "name": "test_normal_completion_updates_both_rows",
+          "class": "bookmarks.tests.test_atomic_snapshot_completion.AtomicSnapshotCompletionTests",
+          "outcome": "passed"
+        }
+      ]
+    }
+  ]
+}

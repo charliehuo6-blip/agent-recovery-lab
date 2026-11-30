@@ -26,3 +26,11 @@ come from [LangGraph #9678](https://github.com/langchain-ai/langgraph/issues/967
 reported by `jjhong011001` and discussed by other contributors. Original framework
 source is not redistributed or patched. The application adapter, local Gitea
 boundary experiment and audit are distinct from the proposed upstream repair.
+
+The linkding case uses the pinned MIT-licensed upstream project by Sascha
+Ißbrücker. Its original license is included in
+`integrations/linkding/UPSTREAM-LICENSE.txt` alongside a small proposed source
+patch. The complete upstream source and runtime dependencies are not bundled.
+The test environment uses Django (BSD-3-Clause), Huey (MIT), and packages from
+linkding's lock file, excluding uWSGI. Local reproduction scripts and reports
+are separate from upstream code. No maintainer review or endorsement is claimed.

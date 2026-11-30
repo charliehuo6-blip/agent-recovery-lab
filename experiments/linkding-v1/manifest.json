@@ -1,0 +1,19 @@
+{
+  "source_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "hash_scheme": "SHA-256 after CRLF to LF normalization",
+  "files": {
+    "integrations/linkding/atomic-html-completion.patch": "da78b051396be6118bd8d96aa43b8da6b38e84b69312fbb4c2b304c2bd2638db",
+    "integrations/linkding/consumer_probe.py": "e820ab42c072eaeef0d49f5e25e5a0d6f4bb916daa7bd608011d19d7d44713dd",
+    "integrations/linkding/process_probe.py": "3162b0b219ba7e63ffdf7f8e05693a65dd5aa01632443238da2a96e6bd77fba8",
+    "integrations/linkding/README.md": "18b05dbd80dfacd8996293341a2b90df7649661099dc85dd21ba3d86cb95a543",
+    "integrations/linkding/requirements.txt": "81b9b93d71900c91447372cebf19d23c6f1199b00f6b3427e7c279213ea202d8",
+    "integrations/linkding/test_atomic_snapshot_completion.py": "26faa2b1bef9aa8fabe05af7406fb9b3b06955dd64c62d08ba47cc6eaf14d397",
+    "integrations/linkding/UPSTREAM-LICENSE.txt": "96dfab90f973f8f6faaf7f98e51178bd1acb188b8f80a3060a7c60e483a20699",
+    "experiments/linkding-v1/consumer-results.json": "f71518ed1c5320814d76236f1ec7d0dc86de8ad383bb6595f5ccd286835ac9c5",
+    "experiments/linkding-v1/process-results.json": "7ad3386a26ad1b5ae7ed2302688a298f7d72b5437ea1e5be2a5efd65e02bedaf",
+    "experiments/linkding-v1/regression-results.json": "39dd97e64ab30c823c3683818d9e5bb24c3795959957998b80b7b50af60fe3f4",
+    "experiments/linkding-v1/validation.json": "4f907963dfb6d0ebf3e9f1b87d0d7418a396ca5b5eb6c6fc63414a4ecf58cd20",
+    "scripts/audit_linkding.py": "01ce331200bf6a2ae7b38ab8764ae8c6db909a08be7ec74f4b45aeb9061f0716",
+    "reports/linkding-recovery.md": "780ce1e3e6f2ac77f93c98e92293305f0aceb512b6b785722d427f3444a3b98f"
+  }
+}

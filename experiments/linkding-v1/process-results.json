@@ -1,0 +1,341 @@
+{
+  "cases": [
+    {
+      "case": "baseline_empty_normal",
+      "terminated_by_parent": false,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_empty_between_saves",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": false,
+        "previous_pointer_preserved": true,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": false,
+        "previous_pointer_preserved": true,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_empty_after_commit",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_existing_normal",
+      "terminated_by_parent": false,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_existing_between_saves",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": false,
+        "previous_pointer_preserved": true,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": false,
+        "previous_pointer_preserved": true,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_existing_after_commit",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "patched_empty_normal",
+      "terminated_by_parent": false,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "patched_empty_between_saves",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "pending",
+        "complete": false,
+        "pending": true,
+        "points_to_target": false,
+        "previous_pointer_preserved": true,
+        "target_selected_for_recovery": true,
+        "gzip_count": 1,
+        "target_file_exists": false,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "patched_empty_after_commit",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 1,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "patched_existing_normal",
+      "terminated_by_parent": false,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "patched_existing_between_saves",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "pending",
+        "complete": false,
+        "pending": true,
+        "points_to_target": false,
+        "previous_pointer_preserved": true,
+        "target_selected_for_recovery": true,
+        "gzip_count": 2,
+        "target_file_exists": false,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "patched_existing_after_commit",
+      "terminated_by_parent": true,
+      "before_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "after_recovery": {
+        "status": "complete",
+        "complete": true,
+        "pending": false,
+        "points_to_target": true,
+        "previous_pointer_preserved": false,
+        "target_selected_for_recovery": false,
+        "gzip_count": 2,
+        "target_file_exists": true,
+        "sqlite_integrity": "ok"
+      },
+      "expectations_passed": true
+    }
+  ],
+  "scope": "service writer process termination; startup hook and queued task recovery",
+  "limits": [
+    "not a full Huey consumer kill",
+    "browser mocked",
+    "SQLite only",
+    "concurrent writers not tested"
+  ],
+  "source_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "platform": "Windows",
+  "python": "3.13.2",
+  "django": "6.0.7",
+  "huey": "2.5.5",
+  "independently_verified": false
+}

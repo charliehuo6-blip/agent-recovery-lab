@@ -1,0 +1,43 @@
+{
+  "platform": "Windows",
+  "python": "3.13.2",
+  "dependencies": {
+    "django": "6.0.7",
+    "huey": "2.5.5",
+    "pytest": "9.0.3",
+    "pytest-django": "4.11.1"
+  },
+  "source_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "runs": [
+    {
+      "stage": "consumer prototype",
+      "completed": 8,
+      "outcome": "all expected states observed"
+    },
+    {
+      "stage": "first publication check",
+      "outcome": "progress-file replacement PermissionError; incomplete"
+    },
+    {
+      "stage": "second publication check",
+      "completed": 7,
+      "outcome": "last child did not emit ready marker before timeout; root cause undetermined"
+    },
+    {
+      "stage": "targeted final case",
+      "completed": 1,
+      "outcome": "passed"
+    },
+    {
+      "stage": "repository unit tests",
+      "completed": 63,
+      "outcome": "passed with normal process permissions; restricted attempts stalled and were stopped"
+    }
+  ],
+  "limits": [
+    "Windows SQLite only",
+    "local HTML writer replaces browser",
+    "no multiple-consumer validation",
+    "no independent verification"
+  ]
+}

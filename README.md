@@ -16,7 +16,22 @@ Check an empty lookup while the original write is pending, safe progress before
 dispatch, and the unresolved claim-before-send crash window. XBSTACK has provided
 technical feedback; this is not yet an independently reproduced result.
 
-## New: Huey consumer crashes can lose tasks or duplicate replayed writes
+## linkding: a real application's snapshot recovery
+
+A killed snapshot worker can leave an asset marked complete without updating
+its bookmark's latest-snapshot pointer. A small transaction patch restores
+pending-state recovery in a pinned linkding checkout. The study includes
+12 service-writer cases, eight consumer/producer cases, and 90 passing tests
+on the patched source. linkding's existing startup lock flush is preserved.
+
+The overlapping-producer controls also expose a separate same-second filename
+collision, which remains unresolved by this patch. All verification is local;
+there is no upstream acceptance or independent reproduction yet.
+
+[Reproduce the application case](integrations/linkding/README.md) ·
+[Results and limitations](reports/linkding-recovery.md)
+
+## Huey consumer crashes can lose tasks or duplicate replayed writes
 
 An unmodified **SqliteHuey 3.5.4** consumer runs a local ledger task. Kill its
 process after dequeue and the job is lost, even with task retries configured.
