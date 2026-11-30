@@ -24,6 +24,7 @@ class LocalReviewTests(unittest.TestCase):
         ):
             with (
                 self.subTest(version=version),
+                patch.object(review_local.sys, "version_info", (3, 13, 2)),
                 patch.object(review_local.shutil, "which", return_value="git"),
                 patch.object(review_local, "command", side_effect=["a" * 40, "", "", version]),
             ):

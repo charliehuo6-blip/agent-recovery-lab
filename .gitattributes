@@ -2,3 +2,4 @@
 /experiments/tool-boundaries-v1/** -text
 /experiments/huey-v1/** -text
 /experiments/recovery-review-*/** -text
+/experiments/launcher-*/** -text

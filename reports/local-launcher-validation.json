@@ -1,0 +1,57 @@
+{
+  "execution": "author local self-check; no independent execution claimed",
+  "date": "2026-11-30",
+  "platform": "Windows",
+  "python": "3.13.2",
+  "routes": [
+    {
+      "route": "offline-uv",
+      "subject_commit": "6450164bf2d02bbe665818116749977f310ce002",
+      "evidence": "experiments/launcher-offline-uv",
+      "bundle": "verification/launcher-v1/author-offline-uv.zip",
+      "bundle_sha256": "5c5e63e0b7f31f16967a7e67657d8462d7c4a780a840bf87e61d4f3a16bf8a03",
+      "live_elapsed_seconds": 103.55,
+      "summary": {
+        "result": "PASS",
+        "cases": {
+          "pending": "PASS: empty lookup; no redispatch; original commits once",
+          "undispatched": "PASS: cancelled before claim/send; fresh recovery writes once",
+          "ambiguous": "PASS: zero writes; remains unresolved (availability limitation)"
+        },
+        "persisted_comments": 2,
+        "client_processes": 7
+      }
+    },
+    {
+      "route": "default-pip",
+      "subject_commit": "6450164bf2d02bbe665818116749977f310ce002",
+      "evidence": "experiments/launcher-default-pip",
+      "bundle": "verification/launcher-v1/author-default-pip.zip",
+      "bundle_sha256": "8a76ab11696c1951c2b7535e4f7bd605c8ba08504e4eeb135857bf8623bd676c",
+      "live_elapsed_seconds": 56.42,
+      "summary": {
+        "result": "PASS",
+        "cases": {
+          "pending": "PASS: empty lookup; no redispatch; original commits once",
+          "undispatched": "PASS: cancelled before claim/send; fresh recovery writes once",
+          "ambiguous": "PASS: zero writes; remains unresolved (availability limitation)"
+        },
+        "persisted_comments": 2,
+        "client_processes": 7
+      }
+    }
+  ],
+  "unit_tests": 63,
+  "unit_seconds": 20.377,
+  "launcher_tests_after_test_portability_adjustment": 7,
+  "ruff_check": "passed",
+  "ruff_format_check": "51 files passed",
+  "network": "Default setup downloads free packages; offline uv uses local cache. Experiments use IPv4 loopback only.",
+  "privacy": "Bundle allowlist inspected; private-metadata sentinel rejection test passed.",
+  "limits": [
+    "Gitea is supplied by the user, not automatically downloaded",
+    "Only Windows/Python 3.13.2 live execution validated",
+    "Summary bundles are not proof of executor identity",
+    "Ambiguous claim-before-send case remains unresolved"
+  ]
+}

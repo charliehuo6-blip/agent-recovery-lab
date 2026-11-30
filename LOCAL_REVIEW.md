@@ -130,3 +130,6 @@ The launcher never automatically deletes your work or enables remote CI.
 
 For individual case commands and the precise assumptions, see the
 [focused review guide](integrations/langgraph/REVIEW.md).
+
+[Author validation and sample feedback bundles](verification/launcher-v1/README.md)
+record the tested setup routes. These are author self-checks, not independent runs.
