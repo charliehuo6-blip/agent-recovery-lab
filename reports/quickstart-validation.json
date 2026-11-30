@@ -1,0 +1,203 @@
+{
+  "environment_setup": "fresh virtual environment; pinned requirements and editable project installed with uv from the local cache in offline mode",
+  "download_time_measured": false,
+  "runs": [
+    {
+      "status": "verified",
+      "python": "3.13.2",
+      "platform": "Windows",
+      "elapsed_seconds": 76.98,
+      "runs": [
+        {
+          "mode": "upstream",
+          "pytest_exit": 1,
+          "cases": [
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[single_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            },
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[double_cancel]",
+              "phase": "call",
+              "outcome": "failed",
+              "cleanup_assertion": true
+            }
+          ],
+          "packages": {
+            "langgraph": "1.2.24",
+            "langgraph-prebuilt": "1.1.3",
+            "langchain-core": "1.8.5",
+            "pytest": "8.3.5",
+            "pytest-asyncio": "0.26.0"
+          }
+        },
+        {
+          "mode": "naive_drain",
+          "pytest_exit": 1,
+          "cases": [
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[single_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            },
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[double_cancel]",
+              "phase": "call",
+              "outcome": "failed",
+              "cleanup_assertion": true
+            }
+          ],
+          "packages": {
+            "langgraph": "1.2.24",
+            "langgraph-prebuilt": "1.1.3",
+            "langchain-core": "1.8.5",
+            "pytest": "8.3.5",
+            "pytest-asyncio": "0.26.0"
+          }
+        },
+        {
+          "mode": "contained",
+          "pytest_exit": 0,
+          "cases": [
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[single_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            },
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[double_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            }
+          ],
+          "packages": {
+            "langgraph": "1.2.24",
+            "langgraph-prebuilt": "1.1.3",
+            "langchain-core": "1.8.5",
+            "pytest": "8.3.5",
+            "pytest-asyncio": "0.26.0"
+          }
+        }
+      ],
+      "integration_passes": 7,
+      "archived_cases_audited": 39,
+      "live_gitea_rerun": false,
+      "sources": {
+        "scripts/quickstart.py": "2430d97eeab11ea7cebb6e107e937f77ec8476fae2508d0cedee501647bccef1",
+        "reproducers/compare_cancellation.py": "30ae6a839adec50606cd4a3b757f67baec5ee5ef524ef000c97c163d905cc49c",
+        "reproducers/langgraph_repeated_cancel.py": "88d8ba0fbc135bed230a6bab7389d31bd4724c8757eed7f3bdd7fbf86fafd015",
+        "integrations/langgraph/test_settlement.py": "b9f93390b2cf821abd0e170a7beb78237cfb083216b0fe4bdd032129eae252a9",
+        "src/recovery_lab/settled_tools.py": "eab20b71df886b246d708494c15c5928fa59bdea1ef9636de647fa55a0340b5b"
+      }
+    },
+    {
+      "status": "verified",
+      "python": "3.13.2",
+      "platform": "Windows",
+      "elapsed_seconds": 13.0,
+      "runs": [
+        {
+          "mode": "upstream",
+          "pytest_exit": 1,
+          "cases": [
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[single_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            },
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[double_cancel]",
+              "phase": "call",
+              "outcome": "failed",
+              "cleanup_assertion": true
+            }
+          ],
+          "packages": {
+            "langgraph": "1.2.24",
+            "langgraph-prebuilt": "1.1.3",
+            "langchain-core": "1.8.5",
+            "pytest": "8.3.5",
+            "pytest-asyncio": "0.26.0"
+          }
+        },
+        {
+          "mode": "naive_drain",
+          "pytest_exit": 1,
+          "cases": [
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[single_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            },
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[double_cancel]",
+              "phase": "call",
+              "outcome": "failed",
+              "cleanup_assertion": true
+            }
+          ],
+          "packages": {
+            "langgraph": "1.2.24",
+            "langgraph-prebuilt": "1.1.3",
+            "langchain-core": "1.8.5",
+            "pytest": "8.3.5",
+            "pytest-asyncio": "0.26.0"
+          }
+        },
+        {
+          "mode": "contained",
+          "pytest_exit": 0,
+          "cases": [
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[single_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            },
+            {
+              "case": "test_cancellation_waits_for_tool_cleanup[double_cancel]",
+              "phase": "call",
+              "outcome": "passed",
+              "cleanup_assertion": false
+            }
+          ],
+          "packages": {
+            "langgraph": "1.2.24",
+            "langgraph-prebuilt": "1.1.3",
+            "langchain-core": "1.8.5",
+            "pytest": "8.3.5",
+            "pytest-asyncio": "0.26.0"
+          }
+        }
+      ],
+      "integration_passes": 7,
+      "archived_cases_audited": 39,
+      "live_gitea_rerun": false,
+      "sources": {
+        "scripts/quickstart.py": "2430d97eeab11ea7cebb6e107e937f77ec8476fae2508d0cedee501647bccef1",
+        "reproducers/compare_cancellation.py": "30ae6a839adec50606cd4a3b757f67baec5ee5ef524ef000c97c163d905cc49c",
+        "reproducers/langgraph_repeated_cancel.py": "88d8ba0fbc135bed230a6bab7389d31bd4724c8757eed7f3bdd7fbf86fafd015",
+        "integrations/langgraph/test_settlement.py": "b9f93390b2cf821abd0e170a7beb78237cfb083216b0fe4bdd032129eae252a9",
+        "src/recovery_lab/settled_tools.py": "eab20b71df886b246d708494c15c5928fa59bdea1ef9636de647fa55a0340b5b"
+      }
+    }
+  ],
+  "failure_diagnostics": {
+    "unrelated_assertion": "rejected",
+    "skipped_case": "rejected",
+    "setup_error": "rejected",
+    "missing_result": "rejected",
+    "timeout": "diagnosed",
+    "existing_output": "preserved"
+  },
+  "unit_tests_passed": 36,
+  "external_review": false,
+  "scope": "local Windows validation only; archived Gitea evidence audited, not rerun"
+}

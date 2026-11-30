@@ -1,5 +1,8 @@
 # Repeated cancellation: proposed cleanup regression
 
+For environment setup and a single command that checks all expected outcomes, use
+the [local quickstart](../QUICKSTART.md).
+
 This standalone test asks whether graph cancellation should wait for cooperative
 tool cleanup even when the caller cancels twice. It is a **proposed contract for
 review**, not an accepted upstream guarantee or a maintainer-confirmed bug.

@@ -2,6 +2,10 @@
 
 **A tool commits a write. The agent crashes before recording success. What happens on retry?**
 
+**Try it locally:** [Quickstart: setup, commands, expected output and diagnosis](QUICKSTART.md).
+Run real ToolNode cancellation controls on a CPU, then audit the saved Gitea
+evidence. No API key, GPU or server is required for this short route.
+
 ## Latest: a failed LangGraph tool batch can still write
 
 An application-level follow-up to the existing
