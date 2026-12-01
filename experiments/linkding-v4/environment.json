@@ -1,0 +1,42 @@
+{
+  "source_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "platform": "Windows",
+  "python": "3.13.2",
+  "django": "6.0.7",
+  "huey": "2.5.5",
+  "postgresql": "17.12",
+  "psycopg": "3.3.2",
+  "playwright": "1.62.0",
+  "chrome": "158.0.8127.38",
+  "singlefile": {
+    "version": "2.0.75",
+    "url": "https://github.com/gildas-lormeau/single-file-cli/releases/download/v2.0.75/single-file.exe",
+    "bytes": 80891447,
+    "sha256": "cfbabd8eeda3acf93ba7d9ee69a0d80964117431c45d568162a8ad642cfa79e9",
+    "verification": "Downloaded over HTTPS from the official release. Release has no published digest; SHA-256 is a locally recorded fingerprint, not independent authentication."
+  },
+  "queue": "SQLite",
+  "application_database": "PostgreSQL",
+  "cases": 12,
+  "repetitions_per_case": 1,
+  "forced_consumer_terminations": 4,
+  "normal_save_cases": 4,
+  "same_second_cases": 4,
+  "server_stopped": true,
+  "resource_validation": "Saved HTML opened in isolated Chrome with HTTP and HTTPS page requests blocked; text, computed CSS, and embedded PNG checked.",
+  "local_attempts": [
+    "Standalone capture smoke passed, with the fixture server stopped before offline inspection.",
+    "First full-run attempt stopped before a complete case, without a usable child traceback. Cause not established.",
+    "Normal-save diagnostic passed after adding separate matrix logging.",
+    "Second full-run attempt identified a Windows PermissionError reading the replaced progress file. Driver now polls again and terminates owned consumer process trees on error.",
+    "Final full matrix ran from fresh databases and output; all 12 expectations matched."
+  ],
+  "limits": [
+    "No browser termination during capture",
+    "No PostgreSQL crash or power loss",
+    "No Linux, Docker, web UI, or independent developer validation",
+    "One consumer with two thread workers",
+    "Small local fixture only",
+    "Standalone SingleFile binary, not the Docker Node package with dependency override"
+  ]
+}

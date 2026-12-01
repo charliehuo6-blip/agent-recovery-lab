@@ -1,0 +1,2 @@
+# Preserve SingleFile output bytes and its original comment whitespace.
+*.html -text -whitespace

@@ -41,6 +41,12 @@ It includes eight forced consumer terminations and four normal overlap controls
 across 16 cases. Transaction state, database pointers and actual gzip payloads are
 checked separately. [Run or audit it locally](integrations/linkding/postgres/README.md).
 
+[Real browser snapshots](reports/linkding-browser.md) extend that check through
+SingleFile and Chrome, including real HTTP content-type detection. Twelve cases
+cover normal saves, consumer termination and same-second snapshots. Saved HTML
+is reopened with page network requests blocked to check text, CSS and embedded
+images. [Reproduce the browser study](integrations/linkding/browser/README.md).
+
 ## Huey consumer crashes can lose tasks or duplicate replayed writes
 
 An unmodified **SqliteHuey 3.5.4** consumer runs a local ledger task. Kill its

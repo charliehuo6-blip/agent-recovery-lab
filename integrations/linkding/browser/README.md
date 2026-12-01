@@ -1,0 +1,113 @@
+# Real browser snapshot study
+
+This route runs linkding's SingleFile subprocess and real HTTP content-type
+detection against a loopback page. Chrome fetches the page, CSS and PNG. linkding
+compresses the returned HTML and saves the PostgreSQL rows. A separate browser
+then opens the decompressed snapshot with HTTP and HTTPS requests blocked.
+
+The normal save, process-kill recovery and same-second overlap cases each run on
+four production source variants: original, atomic patch, filename patch, and both.
+The original PostgreSQL fixture study remains unchanged in `../postgres`.
+
+## Dependencies
+
+Use the Python 3.13 environment and four pinned checkouts described in
+[the PostgreSQL setup](../postgres/README.md#prepare). The upstream source commit
+is `27b7303baf41bb28babc610ac8eaa486e1ddfab5`; apply the same two frozen patches.
+Install the driver and browser inspection library in that environment:
+
+```text
+python -m pip install "psycopg[binary]==3.3.2" "playwright==1.62.0"
+```
+
+Supply an extracted PostgreSQL 17.12 `bin` directory and an installed Chrome
+executable. No Playwright browser download, global installation or system service
+is required. Tests use temporary browser profiles, not your personal profile.
+
+Download `single-file.exe` from the official
+[SingleFile 2.0.75 release](https://github.com/gildas-lormeau/single-file-cli/releases/tag/v2.0.75).
+This CLI version matches the pinned linkding Dockerfile. The study uses the
+standalone Windows executable, not the Docker image's Node package and dependency
+override. The recorded executable has 80,891,447 bytes and SHA-256:
+
+```text
+cfbabd8eeda3acf93ba7d9ee69a0d80964117431c45d568162a8ad642cfa79e9
+```
+
+The release provides no digest. This is a local fingerprint of the official HTTPS
+download, not an independently authenticated publisher checksum. Binaries are not
+included in this repository.
+
+## Run
+
+From the lab root, using that Python environment:
+
+```powershell
+python integrations/linkding/browser/local_run.py --postgres-bin path/to/pgsql/bin --singlefile path/to/single-file.exe --browser 'path/to/chrome.exe' --baseline experiments/local/linkding --atomic experiments/local/linkding-atomic --filename experiments/local/linkding-filename --combined experiments/local/linkding-combined --output experiments/local/browser-review
+```
+
+Use a new output directory. The launcher starts a password-protected PostgreSQL
+cluster on loopback, runs the matrix, then stops its server. Each case has a
+separate temporary application database and HTTP fixture. Huey keeps a SQLite queue.
+Full output is in `matrix.log`; successful completion prints that PostgreSQL stopped.
+
+Expected results are 12 `PASS` lines in `matrix.log`, one for each case, and
+`cases/results.json`. `PASS` means an expectation matched, including the original
+source's broken recovery and overwritten-file outcomes. It does not mean every
+source version recovered successfully.
+
+For a quick diagnostic, add `--case-filter baseline_normal`. This runs one real
+save and offline browser check. A partial run cannot pass the full matrix audit.
+
+```text
+python scripts/audit_linkding_browser.py experiments/local/browser-review/cases
+```
+
+The standard-library auditor checks stored observations. It does not launch the
+application again. Published evidence can be checked with:
+
+```text
+python scripts/audit_linkding_browser.py experiments/linkding-v4
+```
+
+## What is real and what is controlled
+
+Real: Django models, PostgreSQL commits and rollback, Huey consumer processes,
+HTTP HEAD requests, SingleFile subprocesses, Chrome page/resource fetches,
+gzip file writes, and offline browser rendering of saved HTML.
+
+Controlled: a small local page with revision text, an external stylesheet and a
+4-by-4 PNG; a wrapper pauses the first capture and selects its page revision;
+creation timestamps are forced into the same second for the collision case;
+the consumer is killed immediately before saving the bookmark pointer.
+The wrapper calls linkding's original SingleFile function. It does not write a
+substitute HTML file or mock the content-type result.
+
+The loopback host is explicitly allowed through linkding's existing setting.
+Default container extension options are cleared because the container's uBlock
+extension is not installed in this Windows environment. No personal browser
+profile or authenticated website is used.
+
+The consumer kill occurs after SingleFile has returned and the gzip file has
+been written. This tests persistence-boundary recovery, not killing a browser
+mid-capture. PostgreSQL stays running. There is no web UI or Supervisor process.
+
+## Diagnose failures
+
+Inspect `init.log`, `startup.log`, `matrix.log`, `shutdown.log`, and each case's
+consumer log. A `.tmp` file without a completed result is not a successful save.
+Check that the supplied browser and SingleFile paths exist and refer to the
+expected binaries. The database role and password are generated by the launcher.
+Keep incomplete runs and retry in a fresh output directory.
+
+Do not publish raw machine logs or temporary database directories. They can contain
+local paths. Share the portable observations and saved fixture HTML instead.
+If the launcher itself is forcibly terminated, its cleanup cannot be guaranteed;
+inspect and stop only the temporary server and processes created by that run.
+
+## Scope
+
+Windows and Chrome only, one run per case. One consumer with two thread workers,
+not multiple independent consumers. No Linux, Docker, power-loss, PostgreSQL crash,
+public-site coverage or independent developer validation. Resource checks cover
+this small page; they do not establish fidelity for arbitrary websites.
