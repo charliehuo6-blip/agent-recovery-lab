@@ -35,6 +35,12 @@ reproduction yet.
 [Results and limitations](reports/linkding-recovery.md) ·
 [Review the two independent fixes](integrations/linkding/PATCH_REVIEW.md)
 
+The [PostgreSQL consumer study](reports/linkding-postgres.md) repeats the four-version
+comparison with PostgreSQL 17.12 application data and the existing SQLite Huey queue.
+It includes eight forced consumer terminations and four normal overlap controls
+across 16 cases. Transaction state, database pointers and actual gzip payloads are
+checked separately. [Run or audit it locally](integrations/linkding/postgres/README.md).
+
 ## Huey consumer crashes can lose tasks or duplicate replayed writes
 
 An unmodified **SqliteHuey 3.5.4** consumer runs a local ledger task. Kill its

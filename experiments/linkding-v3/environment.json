@@ -1,0 +1,18 @@
+{
+  "upstream_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "python": "3.13.2",
+  "django": "6.0.7",
+  "huey": "2.5.5",
+  "psycopg": "3.3.2",
+  "postgresql": "17.12",
+  "platform": "Windows",
+  "queue_backend": "SQLite",
+  "application_database": "PostgreSQL",
+  "cases": 16,
+  "repetitions_per_case": 1,
+  "forced_terminations": 8,
+  "server_stopped": true,
+  "launcher_smoke": "combined_restart_flush passed; temporary server stopped",
+  "development_attempt": "Initial driver run stopped after two completed cases because a crash-only assertion was also applied to a concurrent case. Fixed the driver, preserved the partial run locally, and reran all 16 cases in a fresh directory.",
+  "scope": "Process-kill recovery with local content fixtures. No server crash, Linux, browser, multi-consumer or independent-user validation."
+}

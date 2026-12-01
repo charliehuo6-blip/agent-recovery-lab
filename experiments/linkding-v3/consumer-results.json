@@ -1,0 +1,1307 @@
+{
+  "server_version": "PostgreSQL 17.12 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",
+  "sources": {
+    "baseline": {
+      "assets_sha256": "325a38718820d212249e3a615ddd74d0d8dfc408ef37f6a50caa517648c54b85"
+    },
+    "atomic": {
+      "assets_sha256": "c9aef8c5881935a6ced277cea8008eebfc4655b796ae4fa7e35620ea160425a9"
+    },
+    "filename": {
+      "assets_sha256": "2ab1db9216ae6b9497ee30e9052f3aa2e3f692b8f678910e5543ea16637a1f15"
+    },
+    "combined": {
+      "assets_sha256": "e66d7d07c226d08816323733db5079addac971f27a5bf6d5df6e02d5358a13d8"
+    }
+  },
+  "cases": [
+    {
+      "case": "baseline_restart_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": false,
+        "autocommit": true,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030647_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030647_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030647_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030647_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_restart_no_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": false,
+        "autocommit": true,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030705_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030705_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030705_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030705_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": false,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_distinct_seconds",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030721_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          },
+          {
+            "name": "snapshot_2026-12-01_030723_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030721_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030723_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "baseline_same_second",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030735_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030735_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030735_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "atomic_restart_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": true,
+        "autocommit": false,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030749_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030749_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030749_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "atomic_restart_no_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": true,
+        "autocommit": false,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030808_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030808_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": false,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "atomic_distinct_seconds",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030825_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          },
+          {
+            "name": "snapshot_2026-12-01_030827_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030825_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030827_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "atomic_same_second",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030838_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030838_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030838_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "filename_restart_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": false,
+        "autocommit": true,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030851_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030851_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030851_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030851_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "filename_restart_no_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": false,
+        "autocommit": true,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030907_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030907_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030907_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030907_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": false,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "filename_distinct_seconds",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030923_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          },
+          {
+            "name": "snapshot_2026-12-01_030925_2_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030923_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030925_2_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "filename_same_second",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030937_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          },
+          {
+            "name": "snapshot_2026-12-01_030937_2_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030937_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030937_2_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_restart_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": true,
+        "autocommit": false,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030949_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_030949_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_030949_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_restart_no_flush",
+      "boundary": {
+        "boundary": "before_bookmark_save",
+        "in_atomic_block": true,
+        "autocommit": false,
+        "writer_sees_complete": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_031008_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_031008_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": false,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_distinct_seconds",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_031026_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          },
+          {
+            "name": "snapshot_2026-12-01_031028_2_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_031026_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_031028_2_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_same_second",
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          },
+          {
+            "id": 2,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 2,
+        "queue_depth": 0,
+        "gzip_count": 0
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_031042_1_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=1",
+            "sha256": "f77e765acee3186cb0f97a039f2f16b8d3dac3db816bdee595bc89f2d6faadd2"
+          },
+          {
+            "name": "snapshot_2026-12-01_031042_2_https___example.com_local-fixture.html.gz",
+            "payload": "snapshot asset=2",
+            "sha256": "1579037a35eefbee9653bbffbccfb17a6d7560620f70478f4069927ffc9f9647"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_031042_1_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          },
+          {
+            "id": 2,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_031042_2_https___example.com_local-fixture.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 2,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 2,
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          },
+          {
+            "event": "writer_started",
+            "asset_id": 2
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "expectations_passed": true
+    }
+  ]
+}

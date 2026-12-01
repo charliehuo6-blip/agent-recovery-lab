@@ -1,0 +1,18 @@
+{
+  "hash_scheme": "SHA-256 after CRLF to LF normalization",
+  "files": {
+    "experiments/linkding-v3/consumer-results.json": "122751fb1888419ff327e800dc23643cfe8be92c74aab1e3ca8abfe5ac8ffbe5",
+    "experiments/linkding-v3/environment.json": "bd36754209491a39129522249e8fa888a7040d1fff6e78d16a9e3762db16cd09",
+    "experiments/linkding-v3/launcher-smoke.json": "3cdabcef56ab09874a1c480e77cd9d9f99b3dd3f1907e6835b8e6502b39f1ba9",
+    "integrations/linkding/patches/01-atomic-html-completion.patch": "4eef5fcfed2f1e3d31ceeb30d0b60edab9728fb307b5158100c750d31599aa7b",
+    "integrations/linkding/patches/02-asset-filename-identity.patch": "5103c098ba8535eaaeb4f393b8b7d303d803c9abd3ed1b562b8d0ae852bb2014",
+    "integrations/linkding/postgres/README.md": "bc7864cb43fd5270d3cbf97c59f59a5cd62a4235af411dabb8cb473d0067cad7",
+    "integrations/linkding/postgres/local_run.py": "de5cba48d4bd8f2b4ecd06e4271ec58f305115054362b8137c3d77c4745ea4d2",
+    "integrations/linkding/postgres/matrix.py": "5bcbed4402b37c42052115f6ac31219d4c6268aa3e318d540b47d507ebdfa7b3",
+    "integrations/linkding/postgres/worker.py": "136c9abed346cf0017be74922599627503b0ac455eb23fb78ebef1eb8e5dcdea",
+    "integrations/linkding/requirements.txt": "81b9b93d71900c91447372cebf19d23c6f1199b00f6b3427e7c279213ea202d8",
+    "reports/linkding-postgres.md": "2009667d65910641d6737b6a7067bc6e66f2805a3b7b4a93dcc5fcbd0114f67e",
+    "scripts/audit_linkding_postgres.py": "8422d4bb2185eb44a80b82d309840bdbc4cab6aaef729114ab9686aee3aad7c3",
+    "tests/test_linkding_postgres_audit.py": "cbdabb790c96b828ccaf570a1aa3157c9f0a075e270d72e89cbfe52f46746a4e"
+  }
+}
