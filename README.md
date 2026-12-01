@@ -47,6 +47,14 @@ cover normal saves, consumer termination and same-second snapshots. Saved HTML
 is reopened with page network requests blocked to check text, CSS and embedded
 images. [Reproduce the browser study](integrations/linkding/browser/README.md).
 
+[Snapshot interruption boundaries](reports/linkding-boundaries.md) extend the
+experiment across capture, compression, transaction commit and task return.
+The comparison also finds a separate failure: a restarted capture can fail while
+linkding accepts temporary HTML left by the interrupted attempt. A small output
+validation patch rejects that false success and prevents unused retry captures
+from being left beside the saved file. The reproduction includes short
+subprocess controls and a real browser matrix with two repetitions per scenario.
+
 ## Huey consumer crashes can lose tasks or duplicate replayed writes
 
 An unmodified **SqliteHuey 3.5.4** consumer runs a local ledger task. Kill its

@@ -1,0 +1,84 @@
+[
+  {
+    "checked": false,
+    "cases": [
+      {
+        "case": "success",
+        "exit_code": 0,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "missing_output",
+        "exit_code": 0,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_no_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_stale_output",
+        "exit_code": 9,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "zero_exit_stale_output",
+        "exit_code": 0,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "failed_new_output",
+        "exit_code": 9,
+        "accepted": true,
+        "expected": true
+      }
+    ]
+  },
+  {
+    "checked": true,
+    "cases": [
+      {
+        "case": "success",
+        "exit_code": 0,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "missing_output",
+        "exit_code": 0,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_no_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_stale_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "zero_exit_stale_output",
+        "exit_code": 0,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_new_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      }
+    ]
+  }
+]

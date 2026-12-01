@@ -1,0 +1,41 @@
+{
+  "source_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "platform": "Windows",
+  "python": "3.13.2",
+  "django": "6.0.7",
+  "huey": "2.5.5",
+  "postgresql": "17.12",
+  "psycopg": "3.3.2",
+  "playwright": "1.62.0",
+  "chrome": "158.0.8127.38",
+  "singlefile": {
+    "version": "2.0.75",
+    "url": "https://github.com/gildas-lormeau/single-file-cli/releases/download/v2.0.75/single-file.exe",
+    "bytes": 80891447,
+    "sha256": "cfbabd8eeda3acf93ba7d9ee69a0d80964117431c45d568162a8ad642cfa79e9",
+    "verification": "Downloaded over HTTPS from the official release. Release has no published digest; SHA-256 is a locally recorded fingerprint, not independent authentication."
+  },
+  "queue": "SQLite",
+  "server_stopped": true,
+  "local_attempts": [
+    "Restricted-environment initdb timed out before the first application case. Its owned initialization processes were stopped; later runs used native local execution.",
+    "A development retry smoke run recorded stale-file false success, but its controller still expected the earlier synthetic child exit code. This was a harness expectation mismatch, not a successful full run.",
+    "A subsequent real SingleFile retry smoke case completed and reproduced stale-file false success.",
+    "The first related suite used filename assertions from the unpatched checkout and a long Windows temporary directory: 89 passed, 5 failed. The checkout was aligned with the existing filename patch test fixtures and given a shorter temporary directory.",
+    "Final related suite passed 94 tests.",
+    "The initial matrix graded 35 cases, then the last case lacked capture-exit evidence because the taskkill helper returned nonzero and triggered a harness assertion. This case is retained as incomplete, not counted as a pass.",
+    "The driver now records termination-command status separately and waits for the actual capture exit. All four killed-retry cases were rerun on fresh databases, with the checked variant built by applying the three published patches to a clean checkout. The updated launcher entry point was exercised; its timeout-cleanup branch was not separately fault-tested.",
+    "The final independent file audit found four completed original-source restarts with unused suffixed temporary files. These were not clean recoveries. Their HTML and timestamps were inspected and archived; the acceptance criteria now explicitly distinguish those original-source defects from the patched outcomes.",
+    "The published matrix combines 32 unaffected initial cases with four rerun cases. All 36 final outcome classifications match the recorded evidence. Both source batches, three superseded successful observations and the incomplete case are retained."
+  ],
+  "limits": [
+    "Windows only",
+    "One consumer, two threads",
+    "Local page only",
+    "PostgreSQL stays alive",
+    "No power loss or disk exhaustion",
+    "No independent reproduction or upstream acceptance",
+    "Standalone SingleFile executable, not the container dependency override",
+    "Two repetitions do not estimate a production failure rate"
+  ]
+}

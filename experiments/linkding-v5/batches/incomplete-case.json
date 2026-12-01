@@ -1,0 +1,117 @@
+{
+  "case": "checked_killed_retry_2",
+  "valid_experiment": false,
+  "reason": "The harness asserted that taskkill returned zero before recording the capture exit code. That assertion failed. The application failure status alone is not enough to validate this case.",
+  "capture_exit_code_recorded": false,
+  "before": {
+    "stored_files": [],
+    "database_vendor": "postgresql",
+    "database_read_check": "ok",
+    "assets": [
+      {
+        "id": 1,
+        "status": "pending",
+        "file": "",
+        "content_matches_asset": false
+      }
+    ],
+    "latest_snapshot_id": null,
+    "lock_held": true,
+    "pending": 1,
+    "queue_depth": 0,
+    "gzip_count": 0,
+    "temporary_files": [
+      "snapshot_2026-12-01_162821_1_http___127.0.0.1_64376_page.tmp"
+    ]
+  },
+  "after": {
+    "stored_files": [],
+    "database_vendor": "postgresql",
+    "database_read_check": "ok",
+    "assets": [
+      {
+        "id": 1,
+        "status": "failure",
+        "file": "",
+        "content_matches_asset": false
+      }
+    ],
+    "latest_snapshot_id": null,
+    "lock_held": false,
+    "pending": 0,
+    "queue_depth": 0,
+    "gzip_count": 0,
+    "temporary_files": [],
+    "events": [
+      {
+        "event": "writer_started",
+        "asset_id": 1
+      }
+    ],
+    "completed_tasks": [
+      {
+        "task": "_process_html_snapshots_task",
+        "exception": null
+      },
+      {
+        "task": "_process_html_snapshots_task",
+        "exception": null
+      }
+    ],
+    "workers": 2,
+    "flush_locks": true,
+    "periodic": false
+  },
+  "http_requests": [
+    {
+      "method": "HEAD",
+      "path": "/page",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/page",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/style.css",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/picture.png",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/style.css",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/picture.png",
+      "revision": 1
+    },
+    {
+      "method": "HEAD",
+      "path": "/page",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/page",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/style.css",
+      "revision": 1
+    },
+    {
+      "method": "GET",
+      "path": "/picture.png",
+      "revision": 1
+    }
+  ]
+}

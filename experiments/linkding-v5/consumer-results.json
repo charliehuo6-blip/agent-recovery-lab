@@ -1,0 +1,5088 @@
+{
+  "server_version": "PostgreSQL 17.12 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",
+  "sources": {
+    "combined": {
+      "assets.py": "e66d7d07c226d08816323733db5079addac971f27a5bf6d5df6e02d5358a13d8",
+      "singlefile.py": "ff286a312fc87074c24a96ed9b50e1ebc93a6ca7352aa25b097ed6b73bfae874",
+      "tasks.py": "07130b7297b92e53bf440da1c22ec602fafb326568ec606d8fcac9a391e81dfe"
+    },
+    "checked": {
+      "assets.py": "e66d7d07c226d08816323733db5079addac971f27a5bf6d5df6e02d5358a13d8",
+      "singlefile.py": "e623f6a2ec609ffdf7b451e47fdbd857cb48702020083b264f7442c8c3b8e689",
+      "tasks.py": "07130b7297b92e53bf440da1c22ec602fafb326568ec606d8fcac9a391e81dfe"
+    }
+  },
+  "repeats": 2,
+  "cases": [
+    {
+      "case": "combined_normal_1",
+      "variant": "combined",
+      "scenario": "normal",
+      "repeat": 1,
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160536_1_http___127.0.0.1_51415_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:51415/page \n saved date: Tue Dec 01 2026 11:05:49 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:51415/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "3cd40d8cca012c1ee6314729359ed9830b3c60510abd940d981a7d34184025b6"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160536_1_http___127.0.0.1_51415_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.355,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_normal_2",
+      "variant": "combined",
+      "scenario": "normal",
+      "repeat": 2,
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160601_1_http___127.0.0.1_61863_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:61863/page \n saved date: Tue Dec 01 2026 11:06:15 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:61863/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "c0f74b2d976b79da200a22443ab05bad98f3e7af87c4c7db9451b82637a2c133"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160601_1_http___127.0.0.1_61863_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.927,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_during_capture_1",
+      "variant": "combined",
+      "scenario": "during_capture",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "during_capture",
+        "observed": "Chrome requested CSS"
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160624_1_http___127.0.0.1_51521_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:51521/page \n saved date: Tue Dec 01 2026 11:06:47 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:51521/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "86b4609a4ea063672c25ec1cf6f3dc08d63fb455f6e690e4c6c44dde560ef7eb"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160624_1_http___127.0.0.1_51521_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.27,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_during_capture_2",
+      "variant": "combined",
+      "scenario": "during_capture",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "during_capture",
+        "observed": "Chrome requested CSS"
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160656_1_http___127.0.0.1_53731_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:53731/page \n saved date: Tue Dec 01 2026 11:07:19 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:53731/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "a835fe446e9fa73fa99b6457048d4fe59bf86a0c6a0df392fbe26ff0256c32a5"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160656_1_http___127.0.0.1_53731_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.87,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_after_capture_1",
+      "variant": "combined",
+      "scenario": "after_capture",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "after_capture",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_160730_1_http___127.0.0.1_55020_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160730_1_http___127.0.0.1_55020_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:55020/page \n saved date: Tue Dec 01 2026 11:07:40 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:55020/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "2d6b00799025cfa68a9794377570fbe4b451b6bbef3ebcf7daec82ed1cff7548"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160730_1_http___127.0.0.1_55020_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_160730_1_http___127.0.0.1_55020_page (2).tmp"
+        ],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 12.404,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_after_capture_2",
+      "variant": "combined",
+      "scenario": "after_capture",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "after_capture",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_160813_1_http___127.0.0.1_58516_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160813_1_http___127.0.0.1_58516_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:58516/page \n saved date: Tue Dec 01 2026 11:08:23 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:58516/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "9b1058f830ab30061ec6acfe80d9885406c99b27c45dc802040768569eb7db4f"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160813_1_http___127.0.0.1_58516_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_160813_1_http___127.0.0.1_58516_page (2).tmp"
+        ],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 13.697,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_mid_gzip_1",
+      "variant": "combined",
+      "scenario": "mid_gzip",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "mid_gzip",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160853_1_http___127.0.0.1_60541_page.html.gz",
+            "valid_gzip": false
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_160853_1_http___127.0.0.1_60541_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160853_1_http___127.0.0.1_60541_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:60541/page \n saved date: Tue Dec 01 2026 11:09:06 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:60541/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "6b0d3bb2e48535c41dcaf52555f836ac1178ac6f1a6408ef1bd44895fdc4a80b"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160853_1_http___127.0.0.1_60541_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_160853_1_http___127.0.0.1_60541_page (2).tmp"
+        ],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.972,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_mid_gzip_2",
+      "variant": "combined",
+      "scenario": "mid_gzip",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "mid_gzip",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160933_1_http___127.0.0.1_63459_page.html.gz",
+            "valid_gzip": false
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_160933_1_http___127.0.0.1_63459_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_160933_1_http___127.0.0.1_63459_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:63459/page \n saved date: Tue Dec 01 2026 11:09:43 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:63459/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "c78b7b1d8fa8e11c761f1e9d172b1c11ffda34f3cd1f372e1ec70fcf5e90047f"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_160933_1_http___127.0.0.1_63459_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_160933_1_http___127.0.0.1_63459_page (2).tmp"
+        ],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.203,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_before_bookmark_1",
+      "variant": "combined",
+      "scenario": "before_bookmark",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "before_bookmark",
+        "in_atomic_block": true,
+        "autocommit": false
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161010_1_http___127.0.0.1_61408_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:61408/page \n saved date: Tue Dec 01 2026 11:10:22 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:61408/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "1bdf09a63ee4dad466e605ce93c10041d4975cfcf3dae175bab4020eb8ac3789"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161010_1_http___127.0.0.1_61408_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:61408/page \n saved date: Tue Dec 01 2026 11:10:40 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:61408/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "f6eae6fca3e809ffd702596453fd12b8ae53802d2c901c3c1af62f66125b79a6"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161010_1_http___127.0.0.1_61408_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.029,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_before_bookmark_2",
+      "variant": "combined",
+      "scenario": "before_bookmark",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "before_bookmark",
+        "in_atomic_block": true,
+        "autocommit": false
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161053_1_http___127.0.0.1_58415_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:58415/page \n saved date: Tue Dec 01 2026 11:11:06 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:58415/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "817a5980b0dd85f6e277ec56ca959891e59989d6d3798ad34c19bcdfbd688e06"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161053_1_http___127.0.0.1_58415_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:58415/page \n saved date: Tue Dec 01 2026 11:11:23 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:58415/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "e2d9a9ccb86b69f1210f31ab1a7ee39f74eb3f6a3eb7e91cb979407294483c80"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161053_1_http___127.0.0.1_58415_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.112,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_after_commit_1",
+      "variant": "combined",
+      "scenario": "after_commit",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "after_commit",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161134_1_http___127.0.0.1_64965_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:64965/page \n saved date: Tue Dec 01 2026 11:11:44 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:64965/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "14a0aabf3913c6e4d73d774988994a18735643224283a279ef060d1592298dd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161134_1_http___127.0.0.1_64965_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161134_1_http___127.0.0.1_64965_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:64965/page \n saved date: Tue Dec 01 2026 11:11:44 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:64965/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "14a0aabf3913c6e4d73d774988994a18735643224283a279ef060d1592298dd2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161134_1_http___127.0.0.1_64965_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.31,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_after_commit_2",
+      "variant": "combined",
+      "scenario": "after_commit",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "after_commit",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161204_1_http___127.0.0.1_59397_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:59397/page \n saved date: Tue Dec 01 2026 11:12:14 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:59397/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "881ac15ec6c98a281f16aedefb1e053e6ef23806d7f11ce5ffff5f36a0de0e34"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161204_1_http___127.0.0.1_59397_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161204_1_http___127.0.0.1_59397_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:59397/page \n saved date: Tue Dec 01 2026 11:12:14 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:59397/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "881ac15ec6c98a281f16aedefb1e053e6ef23806d7f11ce5ffff5f36a0de0e34"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161204_1_http___127.0.0.1_59397_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.3,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_task_return_1",
+      "variant": "combined",
+      "scenario": "task_return",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "task_return",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161233_1_http___127.0.0.1_54266_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:54266/page \n saved date: Tue Dec 01 2026 11:12:45 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:54266/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "9f3b3cfa75f0cb485fed03b89b6760fd68e0f19262911d640dcecff3786b1c6d"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161233_1_http___127.0.0.1_54266_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161233_1_http___127.0.0.1_54266_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:54266/page \n saved date: Tue Dec 01 2026 11:12:45 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:54266/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "9f3b3cfa75f0cb485fed03b89b6760fd68e0f19262911d640dcecff3786b1c6d"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161233_1_http___127.0.0.1_54266_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.517,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_task_return_2",
+      "variant": "combined",
+      "scenario": "task_return",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "task_return",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161304_1_http___127.0.0.1_50339_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:50339/page \n saved date: Tue Dec 01 2026 11:13:16 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:50339/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "86d6ba86b27fe4dd301afa763c9963b03c22a482010db0bf40479efe013075ee"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161304_1_http___127.0.0.1_50339_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161304_1_http___127.0.0.1_50339_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:50339/page \n saved date: Tue Dec 01 2026 11:13:16 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:50339/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "86d6ba86b27fe4dd301afa763c9963b03c22a482010db0bf40479efe013075ee"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161304_1_http___127.0.0.1_50339_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.526,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_failed_retry_1",
+      "variant": "combined",
+      "scenario": "failed_retry",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "failed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_161335_1_http___127.0.0.1_61291_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161335_1_http___127.0.0.1_61291_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:61291/page \n saved date: Tue Dec 01 2026 11:13:45 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:61291/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "a5df8133aa752ce27e5944f4e0c2a2c91ebe43c3970676bcf6933e44149f6c17"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161335_1_http___127.0.0.1_61291_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 64.017,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "a5df8133aa752ce27e5944f4e0c2a2c91ebe43c3970676bcf6933e44149f6c17",
+        "mechanism": "SingleFile with nonexistent browser executable",
+        "exit_code": 4294967295,
+        "temporary_sha256_after": "a5df8133aa752ce27e5944f4e0c2a2c91ebe43c3970676bcf6933e44149f6c17"
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_failed_retry_2",
+      "variant": "combined",
+      "scenario": "failed_retry",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "failed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_161501_1_http___127.0.0.1_57320_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161501_1_http___127.0.0.1_57320_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:57320/page \n saved date: Tue Dec 01 2026 11:15:12 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:57320/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "4353f699a3492d515e85b27c3fecc81e0cdf12b2050283a0a9ebbbadb3afc4b7"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161501_1_http___127.0.0.1_57320_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 65.158,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "4353f699a3492d515e85b27c3fecc81e0cdf12b2050283a0a9ebbbadb3afc4b7",
+        "mechanism": "SingleFile with nonexistent browser executable",
+        "exit_code": 4294967295,
+        "temporary_sha256_after": "4353f699a3492d515e85b27c3fecc81e0cdf12b2050283a0a9ebbbadb3afc4b7"
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_normal_1",
+      "variant": "checked",
+      "scenario": "normal",
+      "repeat": 1,
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161748_1_http___127.0.0.1_56395_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:56395/page \n saved date: Tue Dec 01 2026 11:18:01 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:56395/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "5974956a9ce6ad5324f724cf0f0871a884c33a20bbb259175e9006d3d4b79b68"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161748_1_http___127.0.0.1_56395_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.943,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_normal_2",
+      "variant": "checked",
+      "scenario": "normal",
+      "repeat": 2,
+      "boundary": null,
+      "killed_exit_code": null,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161811_1_http___127.0.0.1_63840_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:63840/page \n saved date: Tue Dec 01 2026 11:18:24 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:63840/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "de2441d232f4b536dea40f0c8f945294d4899df80458196381b30369b3571620"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161811_1_http___127.0.0.1_63840_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.863,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_during_capture_1",
+      "variant": "checked",
+      "scenario": "during_capture",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "during_capture",
+        "observed": "Chrome requested CSS"
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161833_1_http___127.0.0.1_50781_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:50781/page \n saved date: Tue Dec 01 2026 11:18:54 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:50781/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "c8d177e29805b54e2fbb71d24f3ef82445323c9cd1f3a2ec63b4a0568adc5d48"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161833_1_http___127.0.0.1_50781_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.858,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_during_capture_2",
+      "variant": "checked",
+      "scenario": "during_capture",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "during_capture",
+        "observed": "Chrome requested CSS"
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161902_1_http___127.0.0.1_63021_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:63021/page \n saved date: Tue Dec 01 2026 11:19:24 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:63021/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "b7dd5c6b4597fbbaef756d8401d83c26730c561109244d28c4e2ec1b940c8b26"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161902_1_http___127.0.0.1_63021_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.634,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_after_capture_1",
+      "variant": "checked",
+      "scenario": "after_capture",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "after_capture",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_161938_1_http___127.0.0.1_56480_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_161938_1_http___127.0.0.1_56480_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:56480/page \n saved date: Tue Dec 01 2026 11:20:03 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:56480/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "31e808f04ba3fd9085549dc5fe6836178e07633fa8280a817eb26c9c9a62e181"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_161938_1_http___127.0.0.1_56480_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.959,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_after_capture_2",
+      "variant": "checked",
+      "scenario": "after_capture",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "after_capture",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_162013_1_http___127.0.0.1_56713_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162013_1_http___127.0.0.1_56713_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:56713/page \n saved date: Tue Dec 01 2026 11:20:38 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:56713/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "b2b563a45e99fb4b86728b4c97b859c305914965a7bd82a76e3eec768b1dde6d"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162013_1_http___127.0.0.1_56713_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.706,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_mid_gzip_1",
+      "variant": "checked",
+      "scenario": "mid_gzip",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "mid_gzip",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162052_1_http___127.0.0.1_55711_page.html.gz",
+            "valid_gzip": false
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_162052_1_http___127.0.0.1_55711_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162052_1_http___127.0.0.1_55711_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:55711/page \n saved date: Tue Dec 01 2026 11:21:17 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:55711/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "cdae606b06250a892a03965541770d9534ec1cb995f54f3f219753b774535abb"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162052_1_http___127.0.0.1_55711_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.441,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_mid_gzip_2",
+      "variant": "checked",
+      "scenario": "mid_gzip",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "mid_gzip",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162129_1_http___127.0.0.1_51782_page.html.gz",
+            "valid_gzip": false
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [
+          "snapshot_2026-12-01_162129_1_http___127.0.0.1_51782_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162129_1_http___127.0.0.1_51782_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:51782/page \n saved date: Tue Dec 01 2026 11:21:54 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:51782/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "492805bc1433bc130ff347e7e4d18406e987c75da309caf326f1a439ff14b3d2"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162129_1_http___127.0.0.1_51782_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.558,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_before_bookmark_1",
+      "variant": "checked",
+      "scenario": "before_bookmark",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "before_bookmark",
+        "in_atomic_block": true,
+        "autocommit": false
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162204_1_http___127.0.0.1_63824_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:63824/page \n saved date: Tue Dec 01 2026 11:22:14 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:63824/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "f4715b909758dfe4ed765e4d811fc7251a0a58ae8077c07813a84c52182ece4f"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162204_1_http___127.0.0.1_63824_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:63824/page \n saved date: Tue Dec 01 2026 11:22:30 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:63824/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "cfc0b58c8960f1a43c69d246d960610b125bee8a89d5b28988fa67d4e5b4a51f"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162204_1_http___127.0.0.1_63824_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.061,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_before_bookmark_2",
+      "variant": "checked",
+      "scenario": "before_bookmark",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "before_bookmark",
+        "in_atomic_block": true,
+        "autocommit": false
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162239_1_http___127.0.0.1_57526_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:57526/page \n saved date: Tue Dec 01 2026 11:22:49 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:57526/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "1bdc37a70f7639f3efb2f7696ae79c127c6c514afd516f7155cfedcb5f19cfe3"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162239_1_http___127.0.0.1_57526_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:57526/page \n saved date: Tue Dec 01 2026 11:23:06 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:57526/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "e7c5a303d34fad335e6518a18bdf23ef0efddf4ec021ff1ba667a9afc1b9072f"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162239_1_http___127.0.0.1_57526_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 11.708,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_after_commit_1",
+      "variant": "checked",
+      "scenario": "after_commit",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "after_commit",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162315_1_http___127.0.0.1_53563_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:53563/page \n saved date: Tue Dec 01 2026 11:23:25 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:53563/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "394e049482352158d526be3ce3d2a6eec029209771793c267f8c5e2aa0a19e21"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162315_1_http___127.0.0.1_53563_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162315_1_http___127.0.0.1_53563_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:53563/page \n saved date: Tue Dec 01 2026 11:23:25 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:53563/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "394e049482352158d526be3ce3d2a6eec029209771793c267f8c5e2aa0a19e21"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162315_1_http___127.0.0.1_53563_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.266,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_after_commit_2",
+      "variant": "checked",
+      "scenario": "after_commit",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "after_commit",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162342_1_http___127.0.0.1_63404_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:63404/page \n saved date: Tue Dec 01 2026 11:23:51 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:63404/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "3aee69f72cd0d0e3f531d2ec6a85002417b884c574b83c2e48fc6c4dff3096ae"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162342_1_http___127.0.0.1_63404_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": true,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162342_1_http___127.0.0.1_63404_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:63404/page \n saved date: Tue Dec 01 2026 11:23:51 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:63404/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "3aee69f72cd0d0e3f531d2ec6a85002417b884c574b83c2e48fc6c4dff3096ae"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162342_1_http___127.0.0.1_63404_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.11,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_task_return_1",
+      "variant": "checked",
+      "scenario": "task_return",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "task_return",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162408_1_http___127.0.0.1_55543_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:55543/page \n saved date: Tue Dec 01 2026 11:24:18 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:55543/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "40390267a304c14b1be1c1180b17a3a014841734d28c2e28bb898d5acf512f8f"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162408_1_http___127.0.0.1_55543_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162408_1_http___127.0.0.1_55543_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:55543/page \n saved date: Tue Dec 01 2026 11:24:18 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:55543/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "40390267a304c14b1be1c1180b17a3a014841734d28c2e28bb898d5acf512f8f"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162408_1_http___127.0.0.1_55543_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.195,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_task_return_2",
+      "variant": "checked",
+      "scenario": "task_return",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "task_return",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162434_1_http___127.0.0.1_62988_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:62988/page \n saved date: Tue Dec 01 2026 11:24:44 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:62988/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "7215aa256490ac9a16676f1cac12cb8145bbd86435f348c0ada00ae0fa7b4195"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162434_1_http___127.0.0.1_62988_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": []
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_162434_1_http___127.0.0.1_62988_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:62988/page \n saved date: Tue Dec 01 2026 11:24:44 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:62988/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "7215aa256490ac9a16676f1cac12cb8145bbd86435f348c0ada00ae0fa7b4195"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_162434_1_http___127.0.0.1_62988_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 2.17,
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_failed_retry_1",
+      "variant": "checked",
+      "scenario": "failed_retry",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "failed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_162501_1_http___127.0.0.1_63641_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "failure",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 63.647,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "9a3d047a72ec62e1fbe4fc6b0feeca46aaeafae332e290abc16f6fbac24ad3fc",
+        "mechanism": "SingleFile with nonexistent browser executable",
+        "exit_code": 4294967295,
+        "temporary_sha256_after": null
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_failed_retry_2",
+      "variant": "checked",
+      "scenario": "failed_retry",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "failed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_162624_1_http___127.0.0.1_51674_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "failure",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 63.663,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "a49580b67f3dd7450915637c0da8f91275132cedaf20800615a05a2ae91ad27e",
+        "mechanism": "SingleFile with nonexistent browser executable",
+        "exit_code": 4294967295,
+        "temporary_sha256_after": null
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_killed_retry_1",
+      "variant": "combined",
+      "scenario": "killed_retry",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "killed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_163002_1_http___127.0.0.1_55735_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_163002_1_http___127.0.0.1_55735_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:55735/page \n saved date: Tue Dec 01 2026 11:30:13 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:55735/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "e70d48d85caf1aa52cb7e48ae503a847f5d24debe007d5eeb197431796b4e60b"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_163002_1_http___127.0.0.1_55735_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 9.066,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "e70d48d85caf1aa52cb7e48ae503a847f5d24debe007d5eeb197431796b4e60b",
+        "mechanism": "terminate SingleFile tree while Chrome awaits local CSS",
+        "termination_command_exit_code": 0,
+        "exit_code": 1,
+        "temporary_sha256_after": "e70d48d85caf1aa52cb7e48ae503a847f5d24debe007d5eeb197431796b4e60b"
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "combined_killed_retry_2",
+      "variant": "combined",
+      "scenario": "killed_retry",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "killed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_163036_1_http___127.0.0.1_53797_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [
+          {
+            "name": "snapshot_2026-12-01_163036_1_http___127.0.0.1_53797_page.html.gz",
+            "valid_gzip": true,
+            "payload": "<!DOCTYPE html> <html><!--\n Page saved with SingleFile \n url: http://127.0.0.1:53797/page \n saved date: Tue Dec 01 2026 11:30:46 GMT-0500 (\u5317\u7f8e\u4e1c\u90e8\u6807\u51c6\u65f6\u95f4)\n--><meta charset=utf-8><title>Revision 1</title><style>.panel{color:rgb(18,52,86);background:white;padding:24px}</style><meta name=referrer content=no-referrer><link rel=canonical href=http://127.0.0.1:53797/page><meta http-equiv=content-security-policy content=\"default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:;\"><body><main class=panel><h1 id=marker>Snapshot revision 1</h1><p id=body>A local page saved through linkding.</p><img id=picture src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAEElEQVR4nGMQMgmDIwbiOAD5dAnBt7C9wQAAAABJRU5ErkJggg==\" alt=\"Local square\"></main>",
+            "rendered": {
+              "marker": "Snapshot revision 1",
+              "body": "A local page saved through linkding.",
+              "color": "rgb(18, 52, 86)",
+              "image_width": 4,
+              "image_embedded": true,
+              "external_stylesheets": 0,
+              "blocked_http_requests": 0,
+              "browser_version": "158.0.8127.38"
+            },
+            "sha256": "addce7d76c198c5efb393cae70fdc0df876a5ff323b3a8a3454cb0c380742e6e"
+          }
+        ],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "complete",
+            "file": "snapshot_2026-12-01_163036_1_http___127.0.0.1_53797_page.html.gz",
+            "content_matches_asset": true
+          }
+        ],
+        "latest_snapshot_id": 1,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 1,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 8.641,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "addce7d76c198c5efb393cae70fdc0df876a5ff323b3a8a3454cb0c380742e6e",
+        "mechanism": "terminate SingleFile tree while Chrome awaits local CSS",
+        "termination_command_exit_code": 0,
+        "exit_code": 1,
+        "temporary_sha256_after": "addce7d76c198c5efb393cae70fdc0df876a5ff323b3a8a3454cb0c380742e6e"
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_killed_retry_1",
+      "variant": "checked",
+      "scenario": "killed_retry",
+      "repeat": 1,
+      "boundary": {
+        "boundary": "killed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_163110_1_http___127.0.0.1_64289_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "failure",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 8.436,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "70ff399baffeaa69b25e9c9b8faee9b8e661e6b7f4d80915abd3eb7c65b32663",
+        "mechanism": "terminate SingleFile tree while Chrome awaits local CSS",
+        "termination_command_exit_code": 0,
+        "exit_code": 1,
+        "temporary_sha256_after": null
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    },
+    {
+      "case": "checked_killed_retry_2",
+      "variant": "checked",
+      "scenario": "killed_retry",
+      "repeat": 2,
+      "boundary": {
+        "boundary": "killed_retry",
+        "in_atomic_block": false,
+        "autocommit": true
+      },
+      "killed_exit_code": 1,
+      "before": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "pending",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": true,
+        "pending": 1,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [
+          "snapshot_2026-12-01_163139_1_http___127.0.0.1_53432_page.tmp"
+        ]
+      },
+      "after": {
+        "stored_files": [],
+        "database_vendor": "postgresql",
+        "database_read_check": "ok",
+        "assets": [
+          {
+            "id": 1,
+            "status": "failure",
+            "file": "",
+            "content_matches_asset": false
+          }
+        ],
+        "latest_snapshot_id": null,
+        "lock_held": false,
+        "pending": 0,
+        "queue_depth": 0,
+        "gzip_count": 0,
+        "temporary_files": [],
+        "events": [
+          {
+            "event": "writer_started",
+            "asset_id": 1
+          }
+        ],
+        "completed_tasks": [
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          },
+          {
+            "task": "_process_html_snapshots_task",
+            "exception": null
+          }
+        ],
+        "workers": 2,
+        "flush_locks": true,
+        "periodic": false
+      },
+      "consumer_completion_seconds": 10.003,
+      "failure_injection": {
+        "existing_temporary_file": true,
+        "temporary_sha256_before": "c5c4681541e8ec0766df39bf491e8bcb7a6f0027f3a020bb9f334dc042074812",
+        "mechanism": "terminate SingleFile tree while Chrome awaits local CSS",
+        "termination_command_exit_code": 255,
+        "exit_code": 1,
+        "temporary_sha256_after": null
+      },
+      "http_requests": [
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        },
+        {
+          "method": "HEAD",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/page",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/style.css",
+          "revision": 1
+        },
+        {
+          "method": "GET",
+          "path": "/picture.png",
+          "revision": 1
+        }
+      ],
+      "expectations_passed": true
+    }
+  ],
+  "batches": [
+    {
+      "name": "initial",
+      "graded_cases": 35,
+      "included_cases": 32,
+      "incomplete_cases": 1
+    },
+    {
+      "name": "termination-rerun",
+      "graded_cases": 4,
+      "included_cases": 4,
+      "incomplete_cases": 0
+    }
+  ]
+}

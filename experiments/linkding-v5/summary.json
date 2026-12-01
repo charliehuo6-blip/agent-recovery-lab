@@ -1,0 +1,126 @@
+{
+  "cases": 36,
+  "repetitions": 2,
+  "consumer_terminations": 32,
+  "additional_singlefile_tree_terminations": 4,
+  "normal_saves": 4,
+  "clean_successful_restart_outcomes": 20,
+  "restart_outcomes_with_unused_new_capture_files": 4,
+  "false_successes_without_output_validation": 4,
+  "honest_failures_with_output_validation": 4,
+  "execution_batches": [
+    {
+      "name": "initial",
+      "graded_cases": 35,
+      "included_cases": 32,
+      "incomplete_cases": 1
+    },
+    {
+      "name": "termination-rerun",
+      "graded_cases": 4,
+      "included_cases": 4,
+      "incomplete_cases": 0
+    }
+  ],
+  "related_sqlite_tests": {
+    "tests": 94,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "browser_versions": [
+    "158.0.8127.38"
+  ],
+  "consumer_completion_seconds": {
+    "after_capture": {
+      "combined": [
+        12.404,
+        13.697
+      ],
+      "checked": [
+        10.959,
+        11.706
+      ]
+    },
+    "after_commit": {
+      "combined": [
+        2.31,
+        2.3
+      ],
+      "checked": [
+        2.266,
+        2.11
+      ]
+    },
+    "before_bookmark": {
+      "combined": [
+        11.029,
+        11.112
+      ],
+      "checked": [
+        11.061,
+        11.708
+      ]
+    },
+    "during_capture": {
+      "combined": [
+        10.27,
+        10.87
+      ],
+      "checked": [
+        10.858,
+        10.634
+      ]
+    },
+    "failed_retry": {
+      "combined": [
+        64.017,
+        65.158
+      ],
+      "checked": [
+        63.647,
+        63.663
+      ]
+    },
+    "killed_retry": {
+      "combined": [
+        9.066,
+        8.641
+      ],
+      "checked": [
+        8.436,
+        10.003
+      ]
+    },
+    "mid_gzip": {
+      "combined": [
+        11.972,
+        11.203
+      ],
+      "checked": [
+        11.441,
+        10.558
+      ]
+    },
+    "normal": {
+      "combined": [
+        11.355,
+        11.927
+      ],
+      "checked": [
+        10.943,
+        10.863
+      ]
+    },
+    "task_return": {
+      "combined": [
+        2.517,
+        2.526
+      ],
+      "checked": [
+        2.195,
+        2.17
+      ]
+    }
+  }
+}
