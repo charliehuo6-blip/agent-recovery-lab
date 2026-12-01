@@ -1,0 +1,102 @@
+{
+  "kind": "author self-check; not independent reproduction",
+  "lab_commit": "355ca0c3865c391477cc078a00d93f47ca8bbc5b",
+  "upstream_commit": "27b7303baf41bb28babc610ac8eaa486e1ddfab5",
+  "setup": "Clean detached lab checkout and linkding checkouts from local Git mirrors. Only patch 03 applied. Fresh environment installed with uv from an offline package cache; public instructions use pip.",
+  "platform": "Windows",
+  "python": "3.13.2",
+  "packages": {
+    "Django": "6.0.7",
+    "asgiref": "3.11.0",
+    "sqlparse": "0.6.0",
+    "tzdata": "2025.3"
+  },
+  "elapsed_seconds_excluding_setup": 4.266,
+  "original": {
+    "checked": false,
+    "cases": [
+      {
+        "case": "success",
+        "exit_code": 0,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "missing_output",
+        "exit_code": 0,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_no_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_stale_output",
+        "exit_code": 9,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "zero_exit_stale_output",
+        "exit_code": 0,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "failed_new_output",
+        "exit_code": 9,
+        "accepted": true,
+        "expected": true
+      }
+    ]
+  },
+  "patched": {
+    "checked": true,
+    "cases": [
+      {
+        "case": "success",
+        "exit_code": 0,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "case": "missing_output",
+        "exit_code": 0,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_no_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_stale_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "zero_exit_stale_output",
+        "exit_code": 0,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "case": "failed_new_output",
+        "exit_code": 9,
+        "accepted": false,
+        "expected": false
+      }
+    ]
+  },
+  "limits": [
+    "No browser or database run in this check",
+    "No external reviewer",
+    "Public network clone and pip download steps not exercised; local mirrors and cached packages used"
+  ]
+}
