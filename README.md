@@ -61,9 +61,13 @@ child processes but does not need Chrome, PostgreSQL, a model or a GPU.
 | Gitea concurrency | A lookup alone cannot prevent concurrent duplicate writes; a shared local lock has a limited coordination scope | [Results](reports/gitea-results.md) |
 | Controlled tool service | Durable receipts can recover an execution without correcting a wrong model decision | [Results](reports/results.md), [quickstart](QUICKSTART.md) |
 
+An external contributor reported three passing checks in a separate SQLite policy
+fixture on macOS. This is [external policy evidence](reports/external-policy-check.md),
+not an independent run of the Gitea/LangGraph integration.
+
 The project does not claim distributed exactly-once execution, production readiness
-or improved model reasoning. Windows is the validated platform. Other operating
-systems and independent machines are useful next checks, not completed validations.
+or improved model reasoning. Windows is the validated platform for this project's
+live integrations. Independent live runs on other platforms remain open.
 
 ## Current milestone
 

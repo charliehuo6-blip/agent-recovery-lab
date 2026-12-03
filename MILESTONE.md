@@ -1,7 +1,7 @@
 # Local validation milestone
 
 Status as of December 1, 2026: implementation and local evidence complete;
-external validation remains open. This is a review milestone, not a production
+independent live validation remains open. This is a review milestone, not a production
 release or an upstream endorsement.
 
 ## Completed
@@ -35,6 +35,10 @@ status. Respond to concrete review or check failures when available. A lack of
 response is not validation, and the project need not grow while review is pending.
 
 ## Remaining validation
+
+Update on December 3: an external contributor has reported three passing synthetic
+policy checks on macOS. The [source and scope](reports/external-policy-check.md)
+are recorded separately. This does not complete the live reproduction milestone.
 
 1. One developer independently runs a fixed version and reports their environment,
    commands and observed outcomes. Setup failures count as useful feedback, but

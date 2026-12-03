@@ -136,3 +136,8 @@ pinned README but explicitly had not independently run the Gitea fixture.
 That is external technical feedback, not an independent reproduction or endorsement.
 Their commit-before-timeout fixture and this empty-lookup-before-commit case test
 different boundaries. No comment or pull request is submitted by this runner.
+
+In a December 1 follow-up, the reviewer reported three passing cases in a separate
+SQLite policy fixture. They still had not run the live integration. See the
+[external check record](../../reports/external-policy-check.md) for the fixed source,
+environment and limits of that result.
